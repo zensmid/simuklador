@@ -1,92 +1,92 @@
-# Contexto 2026-11-30 04:33 UTC
+# Contexto 2026-12-01 02:02 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
 |---|---|---|---|
-| S&P 500 | 7,297.49 | +1.60% | -5.8% |
-| Nasdaq | 24,129.50 | +2.31% | -9.1% |
-| VIX | 23.81 | -11.16% | +38.4% |
-| 10Y UST | 4.94 | +1.82% | -2.2% |
-| Dólar (DXY) | 104.14 | +0.12% | +2.1% |
-| Petróleo WTI | 84.02 | +1.13% | -17.6% |
-| Oro | 3,694.60 | +1.51% | -8.4% |
-| Cobre | 5.63 | +2.08% | -14.4% |
-| Bitcoin | 60,211.97 | +1.50% | -19.3% |
-| USD/JPY | 159.43 | +0.09% | +1.0% |
-| USD/KRW | 1,328.96 | -1.08% | -0.7% |
-| USD/INR | 92.78 | +0.35% | -2.5% |
-| Nikkei | 59,841.11 | +1.92% | -6.4% |
-| Kospi | 5,155.49 | +4.88% | -10.0% |
-| Hang Seng | 22,870.74 | +0.78% | -1.8% |
-| Nifty | 25,763.25 | +0.61% | +13.5% |
-| Taiwan | 41,076.77 | +4.50% | -9.1% |
-| Jakarta | 5,391.34 | +0.99% | +6.6% |
-| MSCI EM (EEM) | 58.10 | +3.01% | -8.5% |
+| S&P 500 | 7,344.73 | +0.65% | -4.9% |
+| Nasdaq | 24,479.21 | +1.45% | -6.5% |
+| VIX | 21.96 | -7.77% | +13.1% |
+| 10Y UST | 4.92 | -0.26% | -1.3% |
+| Dólar (DXY) | 104.39 | +0.37% | +2.3% |
+| Petróleo WTI | 82.56 | -0.63% | -19.1% |
+| Oro | 3,617.80 | -0.60% | -10.3% |
+| Cobre | 5.53 | +0.19% | -16.0% |
+| Bitcoin | 59,469.94 | -0.82% | -20.9% |
+| USD/JPY | 159.62 | +0.04% | +1.2% |
+| USD/KRW | 1,325.72 | -0.43% | +0.0% |
+| USD/INR | 92.29 | -0.75% | -2.8% |
+| Nikkei | 60,025.23 | -0.08% | -7.2% |
+| Kospi | 5,320.59 | +1.90% | -9.2% |
+| Hang Seng | 22,713.48 | -0.83% | -2.9% |
+| Nifty | 26,150.55 | +2.12% | +15.2% |
+| Taiwan | 41,894.36 | +1.88% | -6.7% |
+| Jakarta | 5,394.30 | +1.05% | +6.7% |
+| MSCI EM (EEM) | 59.76 | +2.86% | -4.7% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| COST US | 2026-12-10 | 10 | 4.92 | +2.0%, -4.7%, -0.9%, +1.2% | 1083.69 (-1%) |
-| 3697 JP | 2027-01-14 | 45 | n/d | +17.6%, -6.4%, -9.3%, +11.1% | 1022.86 (-12%) |
-| V US | 2027-01-26 | 57 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 454.10 (+6%) |
-| MSFT US | 2027-01-27 | 58 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | n/d |
-| TSLA US | 2027-01-27 | 58 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 419.05 (+5%) |
-| AAPL US | 2027-01-28 | 59 | 2.91 | -3.7%, -8.7%, +3.7%, +1.2% | n/d |
-| MA US | 2027-01-28 | 59 | 5.12 | +4.5%, +1.7%, -5.7%, +3.3% | 722.73 (+8%) |
-| 5929 JP | 2027-01-29 | 60 | 60.16 | +9.2%, -10.5%, -2.3%, -7.3% | 4335.71 (+5%) |
-| LLY US | 2027-02-03 | 65 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | n/d |
-| SOBI SS | 2027-02-04 | 66 | 5.72 | +4.2%, +1.3%, +5.4%, +10.4% | 512.92 (+1%) |
-| 6457 JP | 2027-02-04 | 66 | n/d | n/d | 5333.33 (-2%) |
-| 2001 JP | 2027-02-04 | 66 | n/d | n/d | n/d |
-| 2914 JP | 2027-02-10 | 72 | -133.42 | -1.2%, +5.2%, +3.8%, +0.7% | n/d |
-| 4044 JP | 2027-02-10 | 72 | n/d | n/d | 4500.00 (-5%) |
-| DVN US | 2027-02-16 | 78 | 1.54 | -4.3%, -5.6%, -9.1%, -0.5% | n/d |
-| WMT US | 2027-02-18 | 80 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+3%) |
-| 2269 JP | 2027-02-18 | 80 | 75.45 | +4.9%, +9.9%, +2.5%, +0.8% | 4755.00 (+2%) |
-| MELI UW | 2027-02-25 | 87 | 10.14 | -7.9%, -3.1%, -11.3%, -5.2% | n/d |
-| MP US | 2027-02-25 | 87 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | n/d |
-| TBBB US | 2027-03-10 | 100 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | n/d |
-| 2423 HK | 2027-03-16 | 106 | 0.56 | +8.8%, +6.5%, -0.2%, +0.6% | 64.80 (+32%) |
-| 1919 HK | 2027-03-18 | 108 | n/d | n/d | 17.32 (+1%) |
-| 5451 JP | n/d | - | n/d | n/d | n/d |
-| 3569 JP | n/d | - | n/d | n/d | 4300.00 (+20%) |
+| COST US | 2026-12-10 | 9 | 4.92 | +2.0%, -4.7%, -0.9%, +1.2% | 1087.86 (+1%) |
+| PNB IN | 2027-01-19 | 49 | 3.67 | +6.0%, +6.0%, +1.4%, -5.0% | 132.83 (-11%) |
+| V US | 2027-01-26 | 56 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 454.10 (+6%) |
+| MSFT US | 2027-01-27 | 57 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 636.18 (+31%) |
+| TSLA US | 2027-01-27 | 57 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 421.98 (+2%) |
+| AAPL US | 2027-01-28 | 58 | 2.91 | -3.7%, -8.7%, +3.7%, +1.2% | 347.36 (-2%) |
+| MA US | 2027-01-28 | 58 | 5.12 | +4.5%, +1.7%, -5.7%, +3.3% | 722.73 (+9%) |
+| 5929 JP | 2027-01-29 | 59 | 60.16 | +9.2%, -10.5%, -2.3%, -7.3% | 4335.71 (+7%) |
+| LLY US | 2027-02-03 | 64 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | 1482.65 (+6%) |
+| ITUB3 BZ | 2027-02-03 | 64 | n/d | n/d | n/d |
+| CHILE CI | 2027-02-03 | 64 | 3.33 | -1.1%, -2.2%, -0.3%, +2.6% | 187.90 (-6%) |
+| 8058 JP | 2027-02-04 | 65 | 57.47 | +10.5%, -0.8%, +8.2%, +8.9% | 5313.90 (+1%) |
+| 2914 JP | 2027-02-10 | 71 | -133.42 | -1.2%, +5.2%, +3.8%, +0.7% | 6753.14 (+12%) |
+| 011200 KS | 2027-02-10 | 71 | n/d | n/d | 25197.09 (+10%) |
+| 8795 JP | 2027-02-12 | 73 | 90.55 | +0.7%, -2.3%, -0.0%, -5.5% | 5267.00 (+3%) |
+| DVN US | 2027-02-16 | 77 | 1.54 | -4.3%, -5.6%, -9.1%, -0.5% | 59.81 (+36%) |
+| WMT US | 2027-02-18 | 79 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+5%) |
+| MELI UW | 2027-02-25 | 86 | 10.14 | -7.9%, -3.1%, -11.3%, -5.2% | 2152.76 (+40%) |
+| MP US | 2027-02-25 | 86 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 64.50 (+74%) |
+| TBBB US | 2027-03-10 | 99 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 66.73 (-0%) |
+| 1919 HK | 2027-03-18 | 107 | n/d | n/d | 17.34 (-0%) |
+| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+37%) |
+| JSWINFRA IN | n/d | - | n/d | -0.8%, -5.3%, +2.2%, +3.6% | 373.88 (+5%) |
+| 138040 KS | n/d | - | n/d | +2.0%, -1.2%, -3.5%, -0.3% | 141833.33 (+8%) |
 
 ## Titulares recientes
 ### DVN US
+- [+1] DVN vs. OXY: Which Oil Stock Offers Stronger Growth Prospects Now?
 - [+0] How Many Shares of Devon Energy, EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?
 - [+0] 3 Oil Stocks With Direct Leverage To High Crude Prices
 - [+0] DVN Stock Slips Below 50-Day & 200-Day SMA: Time to Buy or Exit?
 - [+1] EQT (EQT) Stock Is Up 4.8% Today as Energy Stocks Rally
 - [+0] Expand Energy (EXE) Stock Is Up 5.1% Today Without Company News
-- [+0] Can Matador Pay Its $3.1 Billion Spending Bill?
 ### AAPL US
-- [+0] SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week
-- [+0] OpenAI just fired back at Apple with a serious claim
-- [+0] Apple, Microsoft, and Google share their best Cyber Monday deals
-- [+0] What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings
-- [+0] The Phone Company That Started Building Cars
-- [+1] Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax
+- [+0] Is Jensen Huang's week in Washington a clearing event?
+- [+0] Ranking the Best "Magnificent Seven" Stocks to Buy for 2027. Here's My No. 6 Pick.
+- [+0] QQQE’s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years
+- [+0] Why Moving Fast is the Secret
+- [+0] Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds
+- [+0] Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions
 ### TBBB US
+- [+0] BBB Foods Is Building an Aldi-Style Discount Chain Across Mexico
 - [+0] BBB Foods Same-Store Sales Jump 20.5%: Rapid Earnings Reaction
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 - [+0] BBB Foods: 3 Key Takeaways for Long-Term Investors
 - [+0] BBB Foods (TBBB) Shares Just Moved, So What Is Going On?
 - [+0] BBB Foods (TBBB) Q3 2026 Earnings Call Transcript
-- [+0] BBB Foods Inc. Q3 2026 Earnings Call Summary
 ### MSFT US
-- [+0] Bill Gates Parted With Most of His Microsoft Shares. Steve Ballmer Kept Most of His Through a 33% Fall, and They Now Pay Him About $3 Million a Day
-- [-1] Operational Risk to Australian Financial System Rising, RBA Says
-- [+0] Microsoft (MSFT) is Officially the #3 Stock Among Hedge Funds
-- [+0] Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”
-- [+0] Which strategies performed best and worst in Q3 2026?
-- [+0] Apple, Microsoft, and Google share their best Cyber Monday deals
+- [+0] Is oversupply contributing to rising GPU prices, falling token costs?
+- [+0] Is Jensen Huang's week in Washington a clearing event?
+- [+1] Jensen Huang heads to Capitol Hill as Lisa Su stacks wins
+- [+0] Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off
+- [+0] Cyber Monday and the fight inside the White House over Nvidia
+- [+1] A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million
 ### MELI UW
+- [+0] Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions
+- [+0] MercadoLibre (MELI) Could Be One of Latin America’s Biggest Wealth-Creating Stocks. Here’s Why.
+- [+0] 2 Beaten-Down Stocks With Massive Upside Potential to Buy and Hold
 - [+0] MercadoLibre (MELI) Rebound Puts Undervalued Narrative Back In Focus
 - [+0] MercadoLibre (MELI) Stock Could Be 49% Undervalued As Brazil Policy News Lifts Sentiment
 - [+0] MercadoLibre Soars 13% in a Week as Brazil Cheers Lula’s Finance Minister Pick. Is the Bottom In?
-- [+0] The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long
-- [+0] 'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy?
-- [+0] PicS (PICS) Stock Is Up 12.0% Today Without Company News
 ### 2914 JP
 - [+0] Japan Tobacco eyes Imperial's US business to replace lost Russian profits
 - [+0] Altria Explores $30 Billion Tobacco Carve-Up. It’s a Race Against Time.
@@ -95,47 +95,47 @@
 - [+1] Japan Tobacco shares surge on report of Imperial Brands takeover
 - [-1] Is Imperial Brands (LSE:IMB) Cheap After Takeover Talk And Cost Cuts?
 ### MP US
+- [+0] MP, CRML, UUUU, USAR Stocks Rise Overnight: Retail Bets Thailand's Myanmar Chemical Ban Could Tighten Rare Earth Supply
 - [+0] USA Rare Earth Is Down 27% in a Month. Can USAR Stock Get Back to Canaccord’s $10 Target?
 - [+0] Lifezone Metals (LZM) Stock Is Up 12.9% Today Without Company News
 - [+0] Top 3 Rare Earth Stocks To Watch In November 2026
 - [+0] Why MP Materials (MP) Is Back In The Spotlight
 - [+0] TMC (TMC) Stock Is Up 14.3% Today Without Company News
-- [+0] As Shares Tumble in 2026, Company Insiders Are Buying These 2 Rare Earth Stocks
 ### LLY US
-- [+0] One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money
-- [+0] 2 Pharmaceutical ETFs Rose Up to 24.62% Over the Past Year, and One Has Gained 75.8% Over Five
-- [+0] 5 Best Healthcare Stocks to Buy According to Jim Cramer and Hedge Funds
-- [+1] Prediction: This Will Be Eli Lilly’s Next Growth Area
-- [+0] Eli Lilly vs. Pfizer: Which Healthcare Stock Is a Better Buy for 2027?
-- [+0] The Bull Case for Eli Lilly Stock Goes Beyond Zepbound and Mounjaro
+- [+1] Jensen Huang heads to Capitol Hill as Lisa Su stacks wins
+- [+0] Eli Lilly and Company (LLY) is Officially the #17 Stock Among Hedge Funds
+- [+0] 5 Stocks That Will Make You Rich in 10 Years
+- [+1] Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS
+- [+0] Eli Lilly's Pipeline Beyond Weight-Loss Drugs Seen Supporting Long-Term Growth, UBS Says
+- [+0] What Is The True Hidden Price Of Eli Lilly Stock?
 ### V US
-- [+0] Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise
-- [+1] 4 Dividend Stocks to Buy After Their 2026 Raises, Including 1 That Yields Nearly 17%
-- [+0] ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake
-- [+1] US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages
-- [+0] Billionaire Andreas Halvorsen’s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%
-- [+0] Every Holiday Swipe Pays a Toll—And These 2 Buffett Stocks Own It
+- [+0] Visa Inc. (V) is Officially the #8 Stock Among Hedge Funds
+- [-1] A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto
+- [+0] Visa Has Huge, Unusual Call Options Activity - Will a Rate Hike Spoil Christmas or Is V Stock Too Cheap?
+- [+0] Billionaire John Armitage’s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio
+- [+1] Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams
+- [+0] Ken Fisher and 7 Other Big Funds Bought Sherwin-Williams Last Quarter, While 9 Sold. Who’s Right?
 ### MA US
-- [+0] Black Friday 2026 sales up despite slower foot traffic
-- [+1] US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages
-- [+0] Billionaire Andreas Halvorsen’s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%
-- [+0] Every Holiday Swipe Pays a Toll—And These 2 Buffett Stocks Own It
-- [+0] Can Holiday Bargain Hunting Boost Visa's Cross-Border Business?
-- [+1] Can American Express Deliver Mid-Teens EPS Growth in 2027?
+- [+1] Online Black Friday sales hit a record $13.1B, but Cyber Monday could push even more
+- [+0] Mastercard Incorporated (MA) is Officially the #9 Stock Among Hedge Funds
+- [+0] Point72 More Than Doubles Its Stake in Mastercard (MA)
+- [+1] Walmart Wins On Black Friday, Leans In On Grocery
+- [+0] Mastercard (MA) Just Gave The Market Something To Think About
+- [-1] A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto
 ### WMT US
-- [+0] What Could Walmart (WMT) Gain From Adding Joe Creed To Its Board?
-- [+0] Amazon vs. Walmart: Where Would You Invest $1,000 Today?
-- [+0] Walmart, Amazon, and Target set holiday returns policies
-- [+0] Apple, Microsoft, and Google share their best Cyber Monday deals
-- [+0] Amazon, Walmart, and Costco launch huge Cyber Monday sales
-- [+0] Walmart Is a Great Business. Is It a Great Stock for 2027?
+- [+0] Acorns CEO: You should get to decide where your tax dollars go
+- [+1] Stock Market Today: Dow Gains As Alphabet Surges; Bill Ackman Makes This Bullish Call (Live Coverage)
+- [+1] Walmart Wins On Black Friday, Leans In On Grocery
+- [+0] Is the “Real Bubble” in Walmart and Costco? They Trade at More Than 3x Alphabet’s Multiple
+- [+0] What Are Home Depot Stock Bulls Missing?
+- [+0] Which ETFs Give You Meta As Its AI Usage Surprises?
 ### TSLA US
-- [+1] Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.
-- [+0] Samsung takes on Tesla over a 2-hour daily household problem
-- [+0] SpaceX and Tesla near all-stock merger deal, WSJ reports
-- [+0] If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares
-- [+0] Tesla (TSLA) Plans 2027 Satellite Connected FSD Rollout Outside China
-- [+1] Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus
+- [+0] Is Jensen Huang's week in Washington a clearing event?
+- [+0] Could Tesla's China exposure be a roadblock to possible SpaceX merger?
+- [+0] Elon Musk's companies are one big AI bet, but is Grok falling behind?
+- [+0] Tesla–SpaceX merger could happen before the end of the year: WSJ
+- [+1] Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck
+- [+0] Tesla stock rises, SpaceX shares slip as merger talks advance
 ### 1919 HK
 - [+0] COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Undervalued On Cash Flow Estimates
 - [+0] How a Looming Port Worker Strike Could Grinch the Holidays
@@ -144,40 +144,19 @@
 - [+1] OOCL revenue up 45.1% on trans-Pacific surge
 - [+0] 4 Ways to Play the Shipping Industry in the Face of the Gas Crunch
 ### COST US
-- [+0] Costco's generous return policy has a major catch
-- [+0] Apple, Microsoft, and Google share their best Cyber Monday deals
-- [+0] Amazon, Walmart, and Costco launch huge Cyber Monday sales
-- [+0] What Is Billionaire Richard Chilton Buying? His 5 Biggest Stock Holdings
-- [+1] Costco Stock Could Deliver Another Strong Year for Shareholders
-- [+0] Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.
-### 2423 HK
-- [+0] 3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value
-- [+0] KE Holdings: 3 Key Takeaways for Long-Term Investors
-- [+1] Does KE Hodlings (BEKE) Have the Potential to Rally 34.12% as Wall Street Analysts Expect?
-- [+1] Is KE Holdings (BEKE) Undervalued As Profit Jumps Despite Softer Revenue?
-- [+0] Don't Overlook These Top-Rated Stocks After Q3 Earnings: ZIM, AS, BEKE
-- [+0] BEKE Q3 Earnings Call Highlights Efficiency and Housing Recovery
-### 2269 JP
-- [+1] Can Meiji Holdings (TSE:2269) Justify Its Price After The Buyback?
-- [+0] Meiji sells China dairy business to Shanghai AustAsia Food
-- [+0] Japan’s Meiji books another impairment on China food business
-- [+0] Meiji to invest in Hello Panda production in US
-### SOBI SS
-- [+0] Swedish Orphan Biovitrum (OM:SOBI) Stock Looks Reasonable On Earnings
-- [+0] Here's Why 'Trend' Investors Would Love Betting on Swedish Orphan Biovitrum (BIOVF)
-- [+0] Is Astellas Pharma (ALPMY) Stock Outpacing Its Medical Peers This Year?
-- [+1] Sobi (OM:SOBI) Stock Price Trails Strong Q3 Earnings Momentum
-- [+0] Swedish Orphan Biovitrum (BIOVF) Tops Q3 Earnings and Revenue Estimates
-- [-1] Earnings Preview: Swedish Orphan Biovitrum (BIOVF) Q3 Earnings Expected to Decline
-### 4044 JP
-- [+1] 3 Global Dividend Stocks Offering Up To 4.1% Yield
-### 5451 JP
-- [+1] Should Raised Dividend Outlook Require Action From Yodoko (TSE:5451) Investors?
-- [+1] Yodoko (TSE:5451) Q1 Profit Growth Keeps Fair Value In View
-### 3569 JP
-- [+1] How Investors Are Reacting To SeirenLtd (TSE:3569) Interim Dividend Review
-### 6457 JP
-- [+1] Half Year Earnings Beat Altering The Investment Case For Glory Stock (TSE:6457)?
+- [+0] Why Elliott Prefers Bonds To Expensive Consumer Defensive Stocks
+- [+0] Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions
+- [+0] Is the “Real Bubble” in Walmart and Costco? They Trade at More Than 3x Alphabet’s Multiple
+- [+0] Costco Costs More Than $1,000 a Share. Here’s How Many It Takes to Pay for Your Membership.
+- [+1] Costco Just Paid Another Special Dividend. Here’s What a $1,000 Investment 20 Years Ago Would Be Worth
+- [+0] Target Is Up 83% This Year but Still Down Over 17% in Five Years. Is the Turnaround Real?
+### 281820 KS
+- [+1] Exploring 3 Undiscovered Gems with Strong Potential
+### PNB IN
+- [+1] India's PNB eyes faster credit growth in fiscal 2028 after pruning low-yield loans, CEO says
+- [+1] Punjab National Bank (BOM:532461) Q1 2027 Earnings Call Highlights: Strong Growth Amidst ...
+- [+0] India's PNB hikes cybersecurity spend as AI models including Anthropic’s Mythos raise risks
+- [+1] Punjab National Bank (BOM:532461) Q3 2026 Earnings Call Highlights: Strong Growth Amidst Margin ...
 ### 5929 JP
 - [+0] Sanwa Holdings (TSE:5929) Stock May Be 19% Overvalued On Cash Flow
 - [+0] Sanwa Holdings (TSE:5929) Stock Could Be 26% Undervalued On Cash Flow
@@ -185,13 +164,39 @@
 - [+1] Global Dividend Stocks Spotlighting Three Key Players
 - [+1] Top Asian Dividend Stocks To Consider In May 2026
 - [+1] Asian Dividend Stocks To Watch In May 2026
-### 2001 JP
-- [+1] How Investors Are Reacting To Nippn Stock Earnings Beat
-- [+0] Can Nippn (TSE:2001) Stay At A Discount After A 105% Run?
-### 3697 JP
-- [+1] SHIFT And 2 Other Japanese Growth Stocks To Watch
-- [+0] SHIFT Heads These 3 Japanese Founder Led Stocks To Watch
-- [+0] SHIFT And 2 Other Japanese Founder Led Stocks To Watch
-- [+1] 3 Japanese Founder Led Stocks With At Least 23% Earnings Growth
-- [+0] SHIFT And 2 More Japanese Founder Led Stocks To Watch
-- [+1] Japanese cybersecurity stocks rally as PHP flaw spurs demand
+### ITUB3 BZ
+- [+0] Itau Unibanco (ITUB) Is Catching Fire on Wall Street
+- [+0] Brazil’s B3 Enlists Itaú, Santander and Four Other Firms for Open BRL Stablecoin
+- [+0] Nu Holdings Scales in Mexico: Can It Unlock New Revenue Streams?
+- [+1] Brazil's Galipolo flags inflationary impact of spending growth in rare fiscal remarks
+- [-1] NU Holdings Builds Its Deposit Base: Can Funding Costs Decline?
+- [+1] ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?
+### CHILE CI
+- [+0] Banco De Chile Q3 Earnings Call Highlights
+- [+0] CME Crypto Derivatives Trading Volume Reaches $469.5B in Q3
+- [+0] Interactive Brokers Adds Ethereum Staking for Eligible Clients
+- [+0] CME Group to Launch Bitcoin Cash and Uniswap Futures
+- [+0] Do Options Traders Know Something About Banco de Chile Stock We Don't?
+- [+1] Banco De Chile (BCH) (Q2 2026) Earnings Call Highlights: Record ROAE of 27. ...
+### 8058 JP
+- [+0] Six Japanese automakers plan over Bt134bn investment in Thailand by 2030
+- [+0] Jensen Huang's Reinstatement Is Great News for GE Vernova
+- [+0] Blackstone's Chant Says Structured Deals Are Fit for Insurance Money
+- [+0] HudBay Minerals Q3 Earnings Call Highlights
+- [+1] Mitsubishi reports operating profit up but sales down in H1 FY27
+- [+0] Berkshire Hathaway Deepens Japan Focus With Fresh Yen Bond Plans
+### 8795 JP
+- [+0] T&D Holdings (TSE:8795) Stock Could Still Be Reasonable On A 321% Run
+- [+1] T&D Holdings Inc (TDHOF) (Q2 2027) Earnings Call Highlights: Profit Hits 53% of Full-Year ...
+- [+0] T&D Holdings (TSE:8795) Stock Looks Reasonable On Its 287% Run
+- [+0] T&D Holdings (TSE:8795) Could Be 9% Undervalued After Its Recent Pullback
+- [+1] T&D Holdings Inc's Dividend Analysis
+- [+1] T&D Holdings Inc (TDHOF) (Q1 2027) Earnings Call Highlights: Strong Profit Growth and ...
+### JSWINFRA IN
+- [+0] What JSW Infrastructure Bulls Got Right
+- [+1] 3 Indian Growth Stocks Retail Investors Are Watching For AI And Infrastructure Exposure
+- [+0] 3 Port Stocks Retail Investors Are Watching As Global Trade Routes Shift
+- [+1] JSW Infrastructure Ltd (BOM:543994) Q3 2026 Earnings Call Highlights: Strong Revenue Growth ...
+### 138040 KS
+- [+0] XRP News: Ripple and Meritz Securities Bring Custody and Tokenization to Korea’s Capital Markets
+- [+0] Webull Corporation Class A Ordinary Shares Q4 2025 Earnings Call Summary
