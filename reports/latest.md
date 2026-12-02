@@ -1,52 +1,52 @@
-# Scan 2026-12-02 10:52 UTC
-Universo: 2842 | con datos y liquidez: 935 | análisis completo: 40
+# Scan 2026-12-02 16:47 UTC
+Universo: 2842 | con datos y liquidez: 1760 | análisis completo: 40
 
 | # | Ticker | Rec | Score | Téc | Fund | Noticias | 3M | 1A |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ITAUCL CI | COMPRA FUERTE | +0.84 | +0.80 | +0.80 | +1.00 | +15% | +40% |
-| 2 | 4503 JP | COMPRA FUERTE | +0.75 | +0.80 | +1.00 | +0.20 | +25% | +60% |
-| 3 | MCX IN | COMPRA FUERTE | +0.73 | +0.80 | +0.67 | +0.67 | +18% | +100% |
-| 4 | 4568 JP | COMPRA FUERTE | +0.67 | +0.80 | +0.83 | +0.10 | +1% | -15% |
-| 5 | TCS IN | COMPRA FUERTE | +0.67 | +0.80 | +0.83 | +0.10 | +8% | -16% |
-| 6 | 4578 JP | COMPRA FUERTE | +0.66 | +0.80 | +0.67 | +0.33 | +6% | +56% |
-| 7 | BSE IN | COMPRA FUERTE | +0.66 | +0.80 | +0.67 | +0.33 | +17% | +42% |
-| 8 | 138040 KS | COMPRA FUERTE | +0.62 | +0.80 | +0.75 | +0.00 | +11% | +23% |
-| 9 | COPEC CI | COMPRA FUERTE | +0.62 | +0.80 | +0.17 | +1.00 | +6% | +2% |
-| 10 | 9503 JP | COMPRA FUERTE | +0.60 | +0.80 | +0.50 | +0.33 | +5% | +9% |
-| 11 | 4612 JP | COMPRA FUERTE | +0.58 | +0.80 | +0.50 | +0.20 | +23% | +48% |
-| 12 | 6160 HK | COMPRA FUERTE | +0.58 | +0.80 | +0.50 | +0.20 | +18% | +23% |
-| 13 | 192820 KS | COMPRA FUERTE | +0.57 | +0.80 | +0.60 | +0.00 | +12% | +103% |
-| 14 | 4768 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +12% | +37% |
-| 15 | SANSERA IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +30% | +208% |
-| 16 | 8750 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.33 | +0.40 | +3% | +54% |
-| 17 | 8060 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.33 | +0.33 | +18% | +31% |
-| 18 | 6501 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.40 | +0.20 | +3% | +10% |
-| 19 | 3626 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +15% | -13% |
-| 20 | COLBUN CI | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +15% | +9% |
-| 21 | 7751 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +6% | +14% |
-| 22 | 316 HK | COMPRA FUERTE | +0.52 | +0.80 | +0.00 | +0.80 | +8% | +31% |
-| 23 | 6701 JP | COMPRA | +0.50 | +0.80 | +0.33 | +0.10 | +4% | -16% |
-| 24 | 6178 JP | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +1% | +70% |
-| 25 | BHEL IN | COMPRA | +0.44 | +0.80 | +0.00 | +0.40 | +4% | +61% |
+| 1 | SANSERA IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +30% | +208% |
+| 2 | URBANCO IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +10% | +34% |
+| 3 | 6457 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +13% | +47% |
+| 4 | JYOTICNC IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +8% | +8% |
+| 5 | MTARTECH IN | COMPRA FUERTE | +0.53 | +0.80 | +0.00 | +0.83 | +1% | +176% |
+| 6 | 360ONE IN | COMPRA FUERTE | +0.51 | +0.80 | +0.00 | +0.75 | +2% | +8% |
+| 7 | JSWINFRA IN | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +1% | +29% |
+| 8 | 7956 JP | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +12% | +50% |
+| 9 | 2327 JP | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +7% | +13% |
+| 10 | 8060 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +20% | +31% |
+| 11 | 7976 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +20% | +76% |
+| 12 | 9831 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +12% | +77% |
+| 13 | CVX US | COMPRA | +0.42 | +0.80 | +0.00 | +0.30 | +3% | +47% |
+| 14 | UNP US | COMPRA | +0.42 | +0.80 | +0.00 | +0.30 | +5% | +34% |
+| 15 | ANET US | COMPRA | +0.40 | +0.80 | +0.00 | +0.20 | +5% | +53% |
+| 16 | 4503 JP | COMPRA | +0.40 | +0.80 | +0.00 | +0.20 | +22% | +59% |
+| 17 | 7269 JP | COMPRA | +0.40 | +0.80 | +0.00 | +0.20 | +5% | -2% |
+| 18 | 8309 JP | COMPRA | +0.39 | +0.80 | +0.00 | +0.17 | +1% | +65% |
+| 19 | 4506 JP | COMPRA | +0.38 | +0.80 | +0.00 | +0.11 | +38% | -16% |
+| 20 | ABEV3 BZ | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +7% | +24% |
+| 21 | PLTR US | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +8% | +9% |
+| 22 | TCS IN | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +8% | -16% |
+| 23 | 6845 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +8% | +13% |
+| 24 | 2212 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +21% | +43% |
+| 25 | 7988 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +2% | +13% |
 
 ## Rebalanceo sugerido
 ```
 ÓRDENES (monto en USD):
   RECORTAR DVN US      $      11,904   20.7% -> 19.5%
-  COMPRAR  ITAUCL CI   $      81,426   COMPRA FUERTE, score +0.84
-  COMPRAR  4503 JP     $      73,752   COMPRA FUERTE, score +0.75
-  COMPRAR  MCX IN      $      57,332   COMPRA FUERTE, score +0.73
-  COMPRAR  4768 JP     $      72,765   COMPRA FUERTE, score +0.68
-  COMPRAR  TCS IN      $      73,467   COMPRA FUERTE, score +0.67
+  COMPRAR  6457 JP     $     100,000   COMPRA FUERTE, score +0.56
+  COMPRAR  URBANCO IN  $      65,860   COMPRA FUERTE, score +0.56
+  COMPRAR  SANSERA IN  $      74,283   COMPRA FUERTE, score +0.56
+  COMPRAR  JYOTICNC IN $      69,060   COMPRA FUERTE, score +0.56
+  COMPRAR  MTARTECH IN $      49,539   COMPRA FUERTE, score +0.53
 
 CARTERA RESULTANTE:
   DVN US      $     195,000   19.5%
   AAPL US     $     101,664   10.2%
-  ITAUCL CI   $      81,426    8.1%
-  4503 JP     $      73,752    7.4%
-  TCS IN      $      73,467    7.3%
-  4768 JP     $      72,765    7.3%
-  MCX IN      $      57,332    5.7%
+  6457 JP     $     100,000   10.0%
+  SANSERA IN  $      74,283    7.4%
+  JYOTICNC IN $      69,060    6.9%
+  URBANCO IN  $      65,860    6.6%
+  MTARTECH IN $      49,539    5.0%
   TBBB US     $      39,426    3.9%
   MSFT US     $      29,352    2.9%
   MELI UW     $      28,013    2.8%
