@@ -1,4 +1,4 @@
-# Contexto 2026-12-12 05:53 UTC
+# Contexto 2026-12-12 11:02 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
@@ -11,7 +11,7 @@
 | Petróleo WTI | 77.20 | -5.75% | -10.8% |
 | Oro | 3,743.70 | -0.06% | -6.4% |
 | Cobre | 5.39 | -1.57% | -14.1% |
-| Bitcoin | 47,457.63 | +1.24% | -19.3% |
+| Bitcoin | 47,711.67 | +1.66% | -20.6% |
 | USD/JPY | 161.56 | +0.29% | +1.1% |
 | USD/KRW | 1,323.70 | -0.17% | -0.8% |
 | USD/INR | 92.42 | -0.35% | -1.7% |
@@ -26,30 +26,30 @@
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| TCS IN | 2027-01-11 | 30 | 38.31 | +3.6%, +0.6%, -1.4%, +1.9% | 2420.27 (-9%) |
-| MCX IN | 2027-01-21 | 40 | 20.10 | +2.0%, -1.6%, +4.8%, +4.5% | 3950.00 (-4%) |
-| 4684 JP | 2027-01-25 | 44 | 51.23 | -0.1%, -1.5%, +7.4%, -1.0% | 6918.18 (+4%) |
+| TCS IN | 2027-01-11 | 29 | 38.31 | +3.6%, +0.6%, -1.4%, +1.9% | 2420.27 (-9%) |
+| MCX IN | 2027-01-21 | 39 | 20.10 | +2.0%, -1.6%, +4.8%, +4.5% | 3950.00 (-4%) |
+| 4684 JP | 2027-01-25 | 43 | 51.23 | -0.1%, -1.5%, +7.4%, -1.0% | 6918.18 (+4%) |
+| 9697 JP | 2027-01-26 | 44 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4855.88 (+7%) |
 | V US | 2027-01-26 | 45 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 458.29 (+7%) |
-| 9697 JP | 2027-01-26 | 45 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4855.88 (+7%) |
+| 8060 JP | 2027-01-27 | 45 | 67.50 | -4.7%, -0.5%, +3.6%, +0.2% | 4150.00 (-2%) |
 | MSFT US | 2027-01-27 | 46 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 636.55 (+45%) |
 | TSLA US | 2027-01-27 | 46 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 409.74 (+17%) |
+| 9042 JP | 2027-01-28 | 46 | n/d | n/d | 5420.00 (+8%) |
 | AAPL US | 2027-01-28 | 47 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 349.41 (+3%) |
 | MA US | 2027-01-28 | 47 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 732.21 (+11%) |
+| 4568 JP | 2027-01-29 | 47 | 39.79 | +10.5%, -11.0%, +5.5%, -0.5% | 3996.00 (+37%) |
 | LLY US | 2027-02-03 | 53 | 11.27 | +10.0%, +6.8%, +13.2%, +1.7% | 1509.59 (+10%) |
-| 2914 JP | 2027-02-10 | 60 | -169.68 | -1.2%, +5.2%, +3.8%, +0.7% | 6780.31 (+11%) |
-| 011200 KS | 2027-02-10 | 60 | n/d | n/d | 25197.09 (+6%) |
+| 021240 KS | 2027-02-05 | 54 | 2299.37 | +3.2%, -0.7%, -3.8%, -0.4% | 134909.10 (+26%) |
+| 2914 JP | 2027-02-10 | 59 | -169.68 | -1.2%, +5.2%, +3.8%, +0.7% | 6780.31 (+11%) |
 | DVN US | 2027-02-16 | 66 | 1.52 | -4.3%, -5.6%, -9.1%, -0.5% | 58.86 (+44%) |
 | WMT US | 2027-02-18 | 68 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+10%) |
 | MELI UW | 2027-02-25 | 75 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+46%) |
 | MP US | 2027-02-25 | 75 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 64.00 (+82%) |
-| COPEC CI | 2027-02-25 | 75 | 0.18 | +0.7%, +0.0%, -0.5%, -1.1% | 7788.41 (+20%) |
-| COST US | 2027-03-04 | 82 | 4.92 | -3.0%, +2.0%, -4.7%, -0.9% | 1105.14 (+5%) |
+| COST US | 2027-03-04 | 82 | 4.92 | -3.0%, +2.0%, -4.7%, -0.9% | 1109.06 (+6%) |
 | TBBB US | 2027-03-10 | 88 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 69.44 (+4%) |
-| 1919 HK | 2027-03-18 | 96 | n/d | n/d | 17.26 (+3%) |
-| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+34%) |
+| 1919 HK | 2027-03-18 | 95 | n/d | n/d | 17.26 (+3%) |
 | 028050 KS | n/d | - | n/d | -1.3%, -2.2%, -9.5%, -0.8% | 79380.95 (+22%) |
-| 064400 KS | n/d | - | n/d | -1.7%, -5.7%, -5.6%, -3.8% | 100533.34 (+10%) |
-| SIGMAADV IN | n/d | - | n/d | n/d | 1044.00 (+5%) |
+| LTM CI | n/d | - | n/d | +6.2%, +0.0%, +11.3%, -5.8% | 33.89 (+24%) |
 
 ## Titulares recientes
 ### DVN US
@@ -60,12 +60,12 @@
 - [+0] 9 Big Funds Bought Devon Energy Last Quarter, While 8 Sold. Who’s Right?
 - [+0] Devon and Diamondback Are Both $50 Billion Oil Giants, but Their Dividends Tell Different Stories
 ### AAPL US
+- [+0] Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?
+- [+0] Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks
+- [+0] Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It
 - [+0] Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring
 - [+0] Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks
 - [+0] Anthropic is winning as cracks emerge in the AI boom
-- [+0] Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging
-- [+0] Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI
-- [+0] Amazon makes bold move that could change how you use Alexa
 ### TBBB US
 - [+1] APi Group And 2 Other Insider Backed Growth Stocks
 - [+0] BBB Foods (TBBB) Adds 603 Stores In Mexico, Is It Still 22% Below Fair Value?
@@ -75,11 +75,11 @@
 - [+0] BBB Foods: 3 Key Takeaways for Long-Term Investors
 ### MSFT US
 - [+0] Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI
+- [+0] Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data
+- [+0] Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks
 - [+0] C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?
 - [+0] A Nvidia-backed firm's stalled $1.65B deal to save a data center site
 - [+0] Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA
-- [+0] Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong
-- [+1] Arista Networks Offers Growth at a Reasonable Price
 ### MELI UW
 - [+0] MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350
 - [+1] Burry Holds Lululemon and MercadoLibre—Why Retail Beats $108B Chip Stakes
@@ -130,12 +130,12 @@
 - [+0] Is Costco Stock Overvalued At 45 Times Expected Earnings?
 - [+0] Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales
 ### TSLA US
+- [+0] Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That
 - [+0] Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’
 - [+0] Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.
 - [+1] 3 Founder Led Stocks With Earnings Growth Up To 38%
 - [+0] Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform
 - [+0] Elon Musk says U.S. debt crisis is "already here." Bitcoin miners feel the heat
-- [+0] Who Will Win the Robotaxi Race?
 ### 1919 HK
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 - [+0] Is China Cosco (CICOY) Stock Outpacing Its Transportation Peers This Year?
@@ -145,13 +145,11 @@
 - [+0] COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Reasonable After A 246% Five Year Run
 ### COST US
 - [+0] AI models keep getting smarter, but 'customers don't really care'
-- [+0] There's more than panic buying at Costco. Look at memberships.
-- [+0] Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered
-- [+1] Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions
-- [+1] Costco Q1 earnings beat estimates with tariff refunds, gas prices
+- [+1] Costco Will Give “the Majority of Tariff Refunds Back to Members.” Don’t Count on a Profit Windfall
 - [+0] Jim Cramer gives Costco investors blunt advice after $30 payout
-### 281820 KS
-- [+1] Exploring 3 Undiscovered Gems with Strong Potential
+- [+0] Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks
+- [-1] Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets
+- [+1] Wall Street’s Hopes for a December Rally Fade With the Winter Sunlight
 ### 028050 KS
 - [+1] Samsung E&A wins $3.5bn contract for Saudi Arabia fertiliser plant
 ### MCX IN
@@ -161,6 +159,8 @@
 ### 4684 JP
 - [+1] OBIC Shares In Focus After Earnings And Dividend Guidance Raise
 - [+1] OBIC Co Ltd's Dividend Analysis
+### 021240 KS
+- [+1] Coway (XKRX:021240) (Q3 2026) Earnings Call Highlights: Record Operating Profit of KRW260. ...
 ### TCS IN
 - [+0] Can Best Buy (BBY) Stay Reasonable On Future Cash Flow?
 - [+0] CORPWATCH: India's IT giants turn captive tech centres into billion-dollar deals
@@ -168,6 +168,13 @@
 - [+0] Satya Nadella went from H-1B worker to Microsoft CEO. The Trump administration just shut that path for his employees
 - [+0] Why Infosys Can Shrug Off the US Green-Card Suspension, For Now
 - [+0] Infosys sees no material impact from U.S. PERM suspension
+### 4568 JP
+- [+0] Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appointment
+- [+0] Will Cancer Drug Delivery Partnership Change Daiichi Sankyo Stock Narrative
+- [+0] AstraZeneca holds guidance as cancer drugs outrun the Farxiga generics hit
+- [+1] Daiichi Sankyo’s first-half profit rises on cancer drug growth; shares up
+- [+0] Anthropic IPO Filing, Steady Crude Prices Energize Asian Stock Markets
+- [+0] AstraZeneca Readies New Portfolio of Targeted Cancer Therapies
 ### 9697 JP
 - [+0] Are Consumer Discretionary Stocks Lagging  Academy Sports and Outdoors (ASO) This Year?
 - [+1] Disney Q4 Earnings Beat Estimates, Revenues Rise Y/Y
@@ -175,14 +182,18 @@
 - [+0] Is Academy Sports and Outdoors (ASO) Stock Outpacing Its Consumer Discretionary Peers This Year?
 - [+1] Capcom (TSE:9697) After Strong Results And A Higher Dividend Looks Fully Valued
 - [+1] Capcom Co Ltd (CCOEF) (Q2 2027) Earnings Call Highlights: Record-Breaking 14th Consecutive ...
-### 064400 KS
-- [+0] Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide
-- [+0] Here's How D-Wave Quantum Prioritizes International Expansion
-- [+0] D-Wave Quantum Inc. Q3 2026 Earnings Call Summary
-- [+0] D-Wave Quantum (QBTS) Lands $100 Million CHIPS Act Deal As Bookings Jump
-- [+1] D-Wave Quantum (QBTS) Unveils Solver Upgrade as Investors Weigh Whether The Stock Is Undervalued
-- [+0] D-Wave Sinks 9% in a Week to a New Low as AI Spending Fears Hit Quantum Stocks
-### COPEC CI
-- [+1] Empresas COPEC SA (XSGO:COPEC) (Q2 2026) Earnings Call Highlights: Record EBITDA and Strategic ...
-- [+1] Empresas COPEC SA (XSGO:COPEC) Q1 2026 Earnings Call Highlights: Strong Energy Division ...
-- [+1] Empresas COPEC SA (XSGO:COPEC) Q4 2025 Earnings Call Highlights: Strategic Gains Amidst Sector ...
+### 8060 JP
+- [+0] Canon Marketing Japan (TSE:8060) Stock May Look Fully Valued On Cash Flow
+- [+1] Canon Marketing Japan (TSE:8060) Stock Q3 Earnings Back Margin Gains
+- [+0] Canon Marketing Japan (TSE:8060) Stock May Trade At A Small Premium To Cash Flow
+- [+0] Canon, Panasonic invested in an AI that creates content “without the need for photography”
+### 9042 JP
+- [+0] Hankyu Hanshin Holdings (TSE:9042) Stock Looks Reasonable Based On Earnings
+- [+1] Can Hankyu Hanshin Holdings (TSE:9042) Justify Its Valuation On The Expanded Buyback?
+### LTM CI
+- [+0] LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks
+- [+0] Copa Holdings' November 2026 Traffic Improves Year Over Year
+- [+0] LATAM Airlines November 2026 Traffic Improves Year Over Year
+- [+0] Avianca Cargo names replacement CEO for departed Diego Elias
+- [+1] Bank of America Turns Bullish on Major Airline Stock
+- [+0] The Zacks Analyst Blog Highlights Copa, LATAM Airlines, Volaris and Ryanair
