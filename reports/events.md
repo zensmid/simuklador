@@ -1,4 +1,4 @@
-# Contexto 2026-12-17 01:49 UTC
+# Contexto 2026-12-17 03:34 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
@@ -7,49 +7,49 @@
 | Nasdaq | 23,448.50 | +1.48% | -4.3% |
 | VIX | 23.77 | -6.42% | -6.6% |
 | 10Y UST | 4.89 | +1.16% | -4.4% |
-| Dólar (DXY) | 106.49 | +0.72% | +2.8% |
-| Petróleo WTI | 79.16 | +4.05% | -7.7% |
-| Oro | 3,690.80 | -1.27% | -4.2% |
-| Cobre | 5.42 | +3.39% | -9.6% |
-| Bitcoin | 44,904.85 | +1.52% | -25.6% |
-| USD/JPY | 162.07 | +0.17% | +1.6% |
-| USD/KRW | 1,351.98 | +0.83% | +1.4% |
-| USD/INR | 92.01 | -0.19% | -2.1% |
-| Nikkei | 59,236.58 | +1.78% | -0.7% |
-| Kospi | 5,132.65 | +2.45% | +3.3% |
-| Hang Seng | 21,784.39 | -1.55% | -7.3% |
-| Nifty | 25,900.60 | -0.12% | +3.0% |
-| Taiwan | 38,099.87 | +5.53% | -5.0% |
-| Jakarta | 5,120.50 | -0.97% | -3.8% |
-| MSCI EM (EEM) | 54.79 | -1.59% | -8.8% |
+| Dólar (DXY) | 106.48 | +0.72% | +2.8% |
+| Petróleo WTI | 79.81 | +4.90% | -6.9% |
+| Oro | 3,697.30 | -1.09% | -4.0% |
+| Cobre | 5.41 | +3.22% | -9.8% |
+| Bitcoin | 45,036.47 | +1.81% | -25.4% |
+| USD/JPY | 162.15 | +0.22% | +1.7% |
+| USD/KRW | 1,349.79 | +0.66% | +1.3% |
+| USD/INR | 92.32 | +0.34% | -1.2% |
+| Nikkei | 59,525.08 | +2.57% | +1.1% |
+| Kospi | 5,122.14 | +1.64% | +1.1% |
+| Hang Seng | 21,877.64 | -0.36% | -6.1% |
+| Nifty | 25,596.20 | -0.27% | +0.8% |
+| Taiwan | 38,142.86 | +3.46% | -5.1% |
+| Jakarta | 5,070.31 | -0.11% | -3.4% |
+| MSCI EM (EEM) | 55.85 | +1.93% | -3.8% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| 2659 JP | 2027-01-07 | 21 | n/d | n/d | 3650.00 (+9%) |
-| COFORGE IN | 2027-01-21 | 35 | 15.30 | +4.4%, +13.6%, +11.2%, -2.0% | 2250.78 (-0%) |
 | V US | 2027-01-26 | 40 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 458.29 (+9%) |
 | MSFT US | 2027-01-27 | 41 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.70 (+50%) |
 | TSLA US | 2027-01-27 | 41 | 0.51 | +0.2%, -15.6%, -3.3%, -3.3% | 406.72 (+12%) |
 | AAPL US | 2027-01-28 | 42 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+7%) |
 | MA US | 2027-01-28 | 42 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 733.46 (+14%) |
-| 9042 JP | 2027-01-28 | 42 | n/d | n/d | 5420.00 (+9%) |
+| 1878 JP | 2027-01-29 | 43 | 65.09 | +10.0%, -7.5%, +0.2%, +4.7% | 3558.75 (+7%) |
 | LLY US | 2027-02-03 | 48 | 11.25 | +10.0%, +6.8%, +13.2%, +1.7% | 1528.23 (+15%) |
+| 2154 JP | 2027-02-05 | 50 | 38.74 | -4.1%, +2.9%, +3.8%, +2.5% | 2450.00 (+19%) |
 | 2914 JP | 2027-02-10 | 55 | -169.68 | -1.2%, +5.2%, +3.8%, +0.7% | 6780.31 (+15%) |
-| 8130 JP | 2027-02-12 | 57 | n/d | n/d | 3400.00 (+4%) |
-| DVN US | 2027-02-16 | 61 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | n/d |
+| 6592 JP | 2027-02-12 | 57 | 18.03 | +3.4%, +5.2%, -7.5%, +10.2% | 1767.50 (-5%) |
+| 9435 JP | 2027-02-12 | 57 | 591.05 | +6.2%, -3.2%, +1.8%, -5.1% | 45760.00 (+11%) |
+| DVN US | 2027-02-16 | 61 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.57 (+49%) |
 | WMT US | 2027-02-18 | 63 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+15%) |
+| ABB IN | 2027-02-18 | 63 | 16.29 | -0.4%, +4.2%, -11.1%, +1.8% | 7281.59 (-2%) |
 | MELI UW | 2027-02-25 | 70 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+50%) |
 | MP US | 2027-02-25 | 70 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+94%) |
-| SHP SJ | 2027-03-02 | 75 | n/d | n/d | 36611.11 (+3%) |
-| DSY SJ | 2027-03-03 | 76 | n/d | n/d | 31575.17 (+9%) |
 | COST US | 2027-03-04 | 77 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+10%) |
-| TBBB US | 2027-03-10 | 83 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 68.83 (+5%) |
-| 1919 HK | 2027-03-18 | 91 | n/d | n/d | 17.13 (+2%) |
-| JYOTICNC IN | n/d | - | n/d | +9.9%, -7.4%, -10.9%, +0.2% | 1130.25 (-0%) |
-| CORONA IN | n/d | - | n/d | -2.1%, +0.7%, -4.7% | 2494.67 (-8%) |
-| AETHER IN | n/d | - | n/d | -3.7%, +1.3%, +0.8%, -0.2% | 1703.14 (-11%) |
-| 4046 JP | n/d | - | n/d | n/d | 2360.00 (+19%) |
+| TBBB US | 2027-03-10 | 83 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 68.76 (+5%) |
+| 3044 TT | 2027-03-10 | 83 | 12.78 | +17.2%, +20.9%, -2.1%, +0.0% | 696.25 (+31%) |
+| 1919 HK | 2027-03-18 | 91 | n/d | n/d | 17.12 (+2%) |
+| 028050 KS | n/d | - | n/d | -1.3%, -2.2%, -9.5%, -0.8% | 79380.95 (+16%) |
+| ACES IJ | n/d | - | n/d | +2.5%, -0.6%, +0.0%, -2.2% | 486.00 (+31%) |
+| 192820 KS | n/d | - | n/d | +2.9%, -0.8%, -0.7%, +2.0% | 347000.00 (-1%) |
+| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+17%) |
 
 ## Titulares recientes
 ### DVN US
@@ -65,7 +65,7 @@
 - [+0] 3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock
 - [+1] Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble
 - [+0] Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates
-- [+0] OpenAI's Skydive kicks off a new era of self-driving computers
+- [+0] Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.
 ### TBBB US
 - [+0] Flat Market? Rule Breakers Want Stocks That Ran!
 - [+1] APi Group And 2 Other Insider Backed Growth Stocks
@@ -75,11 +75,11 @@
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
 - [+0] Cybersecurity experts say don't panic about recent AI announcements
+- [+0] Why AI Agents Making Money Is Scarier Than You Think
+- [+0] Amazon, Microsoft Join Google, Meta In Trump’s AI Safety Pact: What It Means For Big Tech
+- [+1] Chevron (CVX) Gets Texas Approval For 2.7 Gigawatt Power Plant In Permian Basin
+- [+0] ‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord
 - [+1] US stocks rally, powered by tech shares
-- [+0] Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?
-- [+0] Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks
-- [+0] Energy watchdog Ofgem targeted by cyber attack
-- [+0] Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree
 ### MELI UW
 - [+0] Coupang vs. MercadoLibre: Which International Consumer Stock Is a Better Buy for 2027?
 - [+0] Can MELI's Ecosystem Users Unlock More Revenue Per Customer?
@@ -130,12 +130,12 @@
 - [+0] Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock
 - [+1] Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?
 ### TSLA US
-- [+0] Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move
+- [+0] Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys
+- [+0] Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter
+- [+0] Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died
+- [+0] Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom
 - [+0] Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs
 - [+0] Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?
-- [-1] SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.
-- [+0] SpaceX partners with Broadcom to develop custom AI chip, Reuters reports
-- [+0] Tesla kicks off regulatory push to bring robotaxi service to California
 ### 1919 HK
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 - [+0] Is China Cosco (CICOY) Stock Outpacing Its Transportation Peers This Year?
@@ -150,42 +150,20 @@
 - [+1] Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer
 - [+0] How Investors Should Play Costco Stock After Its Q1 Earnings Report
 - [+1] Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?
-### JYOTICNC IN
-- [+1] Jyoti CNC Automation Heads 3 Indian Growth Stocks To Watch
-- [+1] Top 3 Indian Growth Stocks To Watch In November 2026
-- [+1] Shaily Engineering Plastics And 2 Indian Growth Stocks To Watch
-- [+1] 3 Indian Growth Stocks With Earnings Growth Over 30%
-- [+1] Top 3 Indian Growth Stocks To Watch In November 2026
-- [+1] Sterlite Technologies And 2 Indian Growth Stocks To Watch
-### DSY SJ
-- [+1] Discovery Ltd (JSE:DSBP.PFD) (Q1 2026) Earnings Call Highlights: Strong Growth and Strategic ...
-### CORONA IN
-- [+1] Corona Remedies Ltd (NSE:CORONA) (Q2 2027) Earnings Call Highlights: 22% Revenue Growth ...
-### SHP SJ
-- [+1] Shoprite Holdings Ltd's Dividend Analysis
-- [+1] Shoprite Holdings Ltd (SRGHY) (Half Year 2026) Earnings Call Highlights: Strong Revenue Growth ...
-### 2659 JP
-- [+1] Half Year Profit Growth Will Impact San A Shares In SAN A CO LTD (TSE:2659) Investors
-### AETHER IN
-- [+1] 3 Indian Growth Stocks With Earnings Growth Over 23%
-- [+0] Aether Industries Ltd (BOM:543534) (Q2 2027) Earnings Call Highlights: CRAMS and CEM Surpass ...
-- [+0] Aether Industries Ltd (BOM:543534) (Q1 FY27) Earnings Call Highlights: Revenue Surges 27% on ...
-- [+1] Aether Industries Ltd (BOM:543534) Full Year 2026 Earnings Call Highlights: Strong Revenue ...
-### 8130 JP
-- [+0] Sangetsu (TSE:8130) Stock May Trade At A Discount To Fair Value
-- [+1] Is Sangetsu (TSE:8130) Still Below Fair Value Following Its Strong First Quarter?
-### 4046 JP
-- [+0] Osaka Soda (TSE:4046) Stock Looks Undervalued After Its 259% Five Year Run
-- [+1] Can Osaka Soda (TSE:4046) Still Trade At A Discount After Its Buyback?
-- [+0] Is Osaka Soda (TSE:4046) Cheap Given Its Cash Flow Outlook?
-### 9042 JP
-- [+0] Hankyu Hanshin Holdings (TSE:9042) Stock Looks Fully Valued On Future Cash Flow
-- [+0] Hankyu Hanshin Holdings (TSE:9042) Stock Looks Reasonable Based On Earnings
-- [+1] Can Hankyu Hanshin Holdings (TSE:9042) Justify Its Valuation On The Expanded Buyback?
-### COFORGE IN
-- [+0] What Coforge Doubters Missed
-- [+0] Coforge targets security backlogs with new Nuuron AI agents
-- [+1] Missed Coforge's Rally? Here Is What Early Buyers Needed
-- [-1] 3 Stocks Helping Companies Manage AI Risk After Anthropic IPO
-- [+1] 3 Indian Growth Stocks Retail Investors Are Watching For AI And Infrastructure Exposure
-- [+0] 3 AI Infrastructure Stocks to Watch Before TSMC Earnings
+### 028050 KS
+- [+1] Samsung E&A wins $3.5bn contract for Saudi Arabia fertiliser plant
+### ABB IN
+- [+1] ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
+### 6592 JP
+- [+0] Mabuchi Motor (TSE:6592) Stock Looks Overvalued As Its 121% Five Year Run Continues
+- [+0] Mabuchi Motor (TSE:6592) Stock Could Be 38% Overvalued On Cash Flow Views
+### 9435 JP
+- [+0] Hikari Tsushin (TSE:9435) Stock Trades At A Premium To Its Cash Flow
+- [+0] Leopalace21 (TSE:8848) Stock Still Looks Cheap As Its 360% Run Continues
+- [+0] Is Hikari Tsushin (TSE:9435) Priced Too Richly For Its Cash Flow?
+### 1878 JP
+- [+0] Daito Trust ConstructionLtd (TSE:1878) Could Be 26% Undervalued On Raised Earnings Guidance
+### 2154 JP
+- [+0] Is Open Up Group’s (TSE:2154) Leadership Split Reshaping Its Long‑Term Strategic Direction?
+### 281820 KS
+- [+1] Exploring 3 Undiscovered Gems with Strong Potential
