@@ -1,55 +1,55 @@
-# Contexto 2026-12-16 21:04 UTC
+# Contexto 2026-12-17 01:49 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
 |---|---|---|---|
 | S&P 500 | 6,974.08 | +1.17% | -6.0% |
 | Nasdaq | 23,448.50 | +1.48% | -4.3% |
-| VIX | 23.45 | -7.68% | -7.9% |
+| VIX | 23.77 | -6.42% | -6.6% |
 | 10Y UST | 4.89 | +1.16% | -4.4% |
-| Dólar (DXY) | 106.59 | +0.82% | +2.9% |
-| Petróleo WTI | 78.89 | +3.69% | -8.0% |
-| Oro | 3,672.80 | -1.75% | -4.7% |
-| Cobre | 5.33 | +1.58% | -11.2% |
-| Bitcoin | 43,780.20 | -1.03% | -27.5% |
-| USD/JPY | 162.21 | +0.28% | +1.7% |
-| USD/KRW | 1,355.41 | +2.43% | +1.5% |
-| USD/INR | 92.09 | -0.10% | -2.0% |
-| Nikkei | 58,198.21 | -0.83% | -4.8% |
-| Kospi | 5,010.04 | -2.36% | -1.8% |
-| Hang Seng | 22,126.36 | -0.92% | -6.9% |
+| Dólar (DXY) | 106.49 | +0.72% | +2.8% |
+| Petróleo WTI | 79.16 | +4.05% | -7.7% |
+| Oro | 3,690.80 | -1.27% | -4.2% |
+| Cobre | 5.42 | +3.39% | -9.6% |
+| Bitcoin | 44,904.85 | +1.52% | -25.6% |
+| USD/JPY | 162.07 | +0.17% | +1.6% |
+| USD/KRW | 1,351.98 | +0.83% | +1.4% |
+| USD/INR | 92.01 | -0.19% | -2.1% |
+| Nikkei | 59,236.58 | +1.78% | -0.7% |
+| Kospi | 5,132.65 | +2.45% | +3.3% |
+| Hang Seng | 21,784.39 | -1.55% | -7.3% |
 | Nifty | 25,900.60 | -0.12% | +3.0% |
-| Taiwan | 36,102.06 | -2.50% | -12.0% |
+| Taiwan | 38,099.87 | +5.53% | -5.0% |
 | Jakarta | 5,120.50 | -0.97% | -3.8% |
-| MSCI EM (EEM) | 55.87 | +1.96% | -3.8% |
+| MSCI EM (EEM) | 54.79 | -1.59% | -8.8% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| 6814 JP | 2027-01-08 | 22 | n/d | +15.6% | 11150.00 (+47%) |
+| 2659 JP | 2027-01-07 | 21 | n/d | n/d | 3650.00 (+9%) |
+| COFORGE IN | 2027-01-21 | 35 | 15.30 | +4.4%, +13.6%, +11.2%, -2.0% | 2250.78 (-0%) |
 | V US | 2027-01-26 | 40 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 458.29 (+9%) |
-| 9697 JP | 2027-01-26 | 40 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4855.88 (+11%) |
 | MSFT US | 2027-01-27 | 41 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.70 (+50%) |
 | TSLA US | 2027-01-27 | 41 | 0.51 | +0.2%, -15.6%, -3.3%, -3.3% | 406.72 (+12%) |
 | AAPL US | 2027-01-28 | 42 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+7%) |
 | MA US | 2027-01-28 | 42 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 733.46 (+14%) |
-| 2121 JP | 2027-01-29 | 43 | n/d | n/d | 4000.00 (-1%) |
+| 9042 JP | 2027-01-28 | 42 | n/d | n/d | 5420.00 (+9%) |
 | LLY US | 2027-02-03 | 48 | 11.25 | +10.0%, +6.8%, +13.2%, +1.7% | 1528.23 (+15%) |
-| ANET US | 2027-02-09 | 54 | 1.29 | +8.7%, +6.7%, -14.8%, +0.7% | 249.30 (+22%) |
 | 2914 JP | 2027-02-10 | 55 | -169.68 | -1.2%, +5.2%, +3.8%, +0.7% | 6780.31 (+15%) |
-| 6465 JP | 2027-02-11 | 56 | 54.95 | -5.5%, +2.4%, -6.3%, -5.8% | 6575.56 (+23%) |
-| DVN US | 2027-02-16 | 61 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.64 (+49%) |
+| 8130 JP | 2027-02-12 | 57 | n/d | n/d | 3400.00 (+4%) |
+| DVN US | 2027-02-16 | 61 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | n/d |
 | WMT US | 2027-02-18 | 63 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+15%) |
 | MELI UW | 2027-02-25 | 70 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+50%) |
 | MP US | 2027-02-25 | 70 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+94%) |
+| SHP SJ | 2027-03-02 | 75 | n/d | n/d | 36611.11 (+3%) |
+| DSY SJ | 2027-03-03 | 76 | n/d | n/d | 31575.17 (+9%) |
 | COST US | 2027-03-04 | 77 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+10%) |
-| TBBB US | 2027-03-10 | 83 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 68.80 (+5%) |
-| 1919 HK | 2027-03-18 | 91 | n/d | n/d | 17.14 (+3%) |
-| 3692 HK | 2027-04-01 | 105 | n/d | n/d | 48.02 (+35%) |
-| 300 HK | 2027-04-01 | 105 | 0.36 | +2.8%, +2.8% | 117.63 (+16%) |
-| LTM CI | n/d | - | n/d | +6.2%, +0.0%, +11.3%, -5.8% | 33.68 (+29%) |
+| TBBB US | 2027-03-10 | 83 | -1.80 | +11.3%, +18.7%, +0.6%, -5.7% | 68.83 (+5%) |
+| 1919 HK | 2027-03-18 | 91 | n/d | n/d | 17.13 (+2%) |
+| JYOTICNC IN | n/d | - | n/d | +9.9%, -7.4%, -10.9%, +0.2% | 1130.25 (-0%) |
 | CORONA IN | n/d | - | n/d | -2.1%, +0.7%, -4.7% | 2494.67 (-8%) |
-| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+18%) |
+| AETHER IN | n/d | - | n/d | -3.7%, +1.3%, +0.8%, -0.2% | 1703.14 (-11%) |
+| 4046 JP | n/d | - | n/d | n/d | 2360.00 (+19%) |
 
 ## Titulares recientes
 ### DVN US
@@ -75,11 +75,11 @@
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
 - [+0] Cybersecurity experts say don't panic about recent AI announcements
+- [+1] US stocks rally, powered by tech shares
 - [+0] Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?
 - [+0] Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks
 - [+0] Energy watchdog Ofgem targeted by cyber attack
 - [+0] Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree
-- [+0] US stocks jump, powered by tech shares
 ### MELI UW
 - [+0] Coupang vs. MercadoLibre: Which International Consumer Stock Is a Better Buy for 2027?
 - [+0] Can MELI's Ecosystem Users Unlock More Revenue Per Customer?
@@ -88,9 +88,9 @@
 - [+0] Is MercadoLibre (MELI) Spending Its Way to a Stronger Next Five Years?
 - [+1] Is MercadoLibre (MELI) A Bargain On Revenue Growth And Mago Momentum?
 ### 2914 JP
+- [+0] Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD
 - [+0] Sector Update: Consumer Stocks Ease Late Afternoon
 - [+0] Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco
-- [+0] Stocks to Watch: Anthropic, Nvidia, AMD
 - [+0] Sector Update: Consumer Stocks Mixed in Afternoon Trading
 - [+0] US tobacco giant swoops on Imperial Brands with £28bn offer
 - [+0] US tobacco giant swoops on Imperial Brands with £28bn offer
@@ -102,26 +102,26 @@
 - [+0] 3 Rare Earth Stocks for 2027 as Supply Security Stays in Sharp Focus
 - [+0] USA Rare Earth Sinks 19% in a Week to a 52-Week Low on a $300 Million Raise. Time to Buy?
 ### LLY US
+- [+0] Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors
 - [+0] Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond
 - [+0] Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer
 - [+0] Eli Lilly Stocks Fall 1.5% Despite EU Approval of Foundayo Weight-Loss Pill
 - [+1] Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low?
 - [+1] Eli Lilly’s GLP-1 Pill Receives Approval to Treat Type 2 Diabetes in Europe
-- [+0] Should You Buy Pfizer Stock At $26?
 ### V US
+- [+0] 4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October
 - [+0] Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?
 - [+0] Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell
 - [+0] Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends
 - [+0] Visa Is Up 20% in a Year. Wells Fargo Sees Another 16%
 - [+0] Analysts' Top S&P 500 Stocks to Buy Now
-- [+0] Visa Is Up 20% in a Year. Bank of America’s $500 Target Needs Its Premium Multiple to Hold
 ### MA US
+- [+0] 4 Financial Stocks to Buy That Are Up More Than 10% Since the Stock Market Peaked in October
 - [+1] Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments
 - [+0] SoFi Technologies vs. S&P Global: Which Financial Stock Is a Better Buy for 2027?
 - [+0] Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?
 - [+0] Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends
 - [+0] Visa Is Up 20% in a Year. Bank of America’s $500 Target Needs Its Premium Multiple to Hold
-- [+0] Mastercard Is Finally Lapping Capital One’s Debit Move. Bank of America Sees Another 25%
 ### WMT US
 - [+0] Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread
 - [+0] Jobless Claims Went From 208,000 To 6.1 Million In 4 Weeks. What Would A Bioterror Attack Do?
@@ -130,12 +130,12 @@
 - [+0] Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock
 - [+1] Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?
 ### TSLA US
-- [+0] Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments
-- [+0] Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?
-- [+0] Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron
-- [+0] Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.
-- [+0] Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter
-- [+0] Sector Update: Consumer Stocks Mixed in Afternoon Trading
+- [+0] Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move
+- [+0] Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs
+- [+0] Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?
+- [-1] SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia.
+- [+0] SpaceX partners with Broadcom to develop custom AI chip, Reuters reports
+- [+0] Tesla kicks off regulatory push to bring robotaxi service to California
 ### 1919 HK
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 - [+0] Is China Cosco (CICOY) Stock Outpacing Its Transportation Peers This Year?
@@ -150,48 +150,42 @@
 - [+1] Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer
 - [+0] How Investors Should Play Costco Stock After Its Q1 Earnings Report
 - [+1] Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?
-### 2121 JP
-- [+0] SBI Holdings Says $289 Million Bitbank Deal Will Make It Japan's Largest Crypto Exchange
-- [+1] Did MIXI’s (TSE:2121) Sports-Fueled Guidance Upgrade Just Recast its Dividend-Supported Investment Narrative?
-### 3692 HK
-- [+0] Bernstein lists five Chinese pharma stocks for a positive 2027
-- [+0] Hansoh Pharmaceutical Group (SEHK:3692) Stock Looks Like A Bargain At Today’s Price
-- [+0] Which ETFs Give You Bayer After Its Proposed Cancer Deal?
-- [+0] Bayer signs $3.25bn oncology deal with Hansoh Pharma
-- [+0] Bayer signs $3.25bn oncology deal with Hansoh Pharma
-- [+0] China's Hansoh Pharma strikes drug deal with Bayer unit worth nearly $3.3 billion
-### 6814 JP
-- [+0] Does Furuno Electric (TSE:6814) Justify Its Price On Cash Flow?
-- [+0] Is Furuno Electric (TSE:6814) Reasonable Or Stretched On Cash Flow?
-- [+0] Does Furuno’s Upgraded Guidance And Higher Dividends Change The Bull Case For Furuno Electric (TSE:6814)?
-- [+0] Furuno Electric (TSE:6814) Jumped, What Is Driving Attention Now?
-### 9697 JP
-- [+0] Are Consumer Discretionary Stocks Lagging  Cintas (CTAS) This Year?
-- [+0] Are Consumer Discretionary Stocks Lagging  Academy Sports and Outdoors (ASO) This Year?
-- [+1] Disney Q4 Earnings Beat Estimates, Revenues Rise Y/Y
-- [+0] Capcom (TSE:9697) Stock Looks Fully Valued As Its 220% Run Continues
-- [+0] Is Academy Sports and Outdoors (ASO) Stock Outpacing Its Consumer Discretionary Peers This Year?
-- [+1] Capcom (TSE:9697) After Strong Results And A Higher Dividend Looks Fully Valued
-### ANET US
-- [+0] Cisco Stock Is Making a Comeback Few Expected
-- [+0] 3 Unstoppable AI Stocks to Buy Hand Over Fist in December
-- [+0] Arista Networks vs. Monday.com: Which Tech Stock Is a Better Buy for 2027?
-- [+1] JBL Q1 Earnings Beat on Demand and Supply Chain Execution
-- [+0] Arista Networks (ANET) Stock May Be Above Fair Value Following AI Demand News
-- [+1] 5 stocks poised to gain from data center post-quantum cryptography upgrades
-### LTM CI
-- [+1] LATAM Airlines Group Sees EBITDA Above $4.05 Billion Despite Fuel Cost Surge
-- [+0] LATAM (LTM) Moves 9.8% Higher: Will This Strength Last?
-- [+0] LATAM Airlines Soars 10%, United Up 10% as Sinking Oil Prices Lift Airline Stocks
-- [+0] Copa Holdings' November 2026 Traffic Improves Year Over Year
-- [+0] LATAM Airlines November 2026 Traffic Improves Year Over Year
-- [+0] Avianca Cargo names replacement CEO for departed Diego Elias
-### 6465 JP
-- [+0] Hoshizaki (TSE:6465) Stock May Be 38% Undervalued On Cash Flow
-- [+1] Hoshizaki (TSE:6465) The Latest Update Raises A Bigger Question
+### JYOTICNC IN
+- [+1] Jyoti CNC Automation Heads 3 Indian Growth Stocks To Watch
+- [+1] Top 3 Indian Growth Stocks To Watch In November 2026
+- [+1] Shaily Engineering Plastics And 2 Indian Growth Stocks To Watch
+- [+1] 3 Indian Growth Stocks With Earnings Growth Over 30%
+- [+1] Top 3 Indian Growth Stocks To Watch In November 2026
+- [+1] Sterlite Technologies And 2 Indian Growth Stocks To Watch
+### DSY SJ
+- [+1] Discovery Ltd (JSE:DSBP.PFD) (Q1 2026) Earnings Call Highlights: Strong Growth and Strategic ...
 ### CORONA IN
 - [+1] Corona Remedies Ltd (NSE:CORONA) (Q2 2027) Earnings Call Highlights: 22% Revenue Growth ...
-### 300 HK
-- [+1] AB Electrolux (OM:ELUX B) Expands North America Partnership, Is It Still 22% Below Fair Value?
-### 281820 KS
-- [+1] Exploring 3 Undiscovered Gems with Strong Potential
+### SHP SJ
+- [+1] Shoprite Holdings Ltd's Dividend Analysis
+- [+1] Shoprite Holdings Ltd (SRGHY) (Half Year 2026) Earnings Call Highlights: Strong Revenue Growth ...
+### 2659 JP
+- [+1] Half Year Profit Growth Will Impact San A Shares In SAN A CO LTD (TSE:2659) Investors
+### AETHER IN
+- [+1] 3 Indian Growth Stocks With Earnings Growth Over 23%
+- [+0] Aether Industries Ltd (BOM:543534) (Q2 2027) Earnings Call Highlights: CRAMS and CEM Surpass ...
+- [+0] Aether Industries Ltd (BOM:543534) (Q1 FY27) Earnings Call Highlights: Revenue Surges 27% on ...
+- [+1] Aether Industries Ltd (BOM:543534) Full Year 2026 Earnings Call Highlights: Strong Revenue ...
+### 8130 JP
+- [+0] Sangetsu (TSE:8130) Stock May Trade At A Discount To Fair Value
+- [+1] Is Sangetsu (TSE:8130) Still Below Fair Value Following Its Strong First Quarter?
+### 4046 JP
+- [+0] Osaka Soda (TSE:4046) Stock Looks Undervalued After Its 259% Five Year Run
+- [+1] Can Osaka Soda (TSE:4046) Still Trade At A Discount After Its Buyback?
+- [+0] Is Osaka Soda (TSE:4046) Cheap Given Its Cash Flow Outlook?
+### 9042 JP
+- [+0] Hankyu Hanshin Holdings (TSE:9042) Stock Looks Fully Valued On Future Cash Flow
+- [+0] Hankyu Hanshin Holdings (TSE:9042) Stock Looks Reasonable Based On Earnings
+- [+1] Can Hankyu Hanshin Holdings (TSE:9042) Justify Its Valuation On The Expanded Buyback?
+### COFORGE IN
+- [+0] What Coforge Doubters Missed
+- [+0] Coforge targets security backlogs with new Nuuron AI agents
+- [+1] Missed Coforge's Rally? Here Is What Early Buyers Needed
+- [-1] 3 Stocks Helping Companies Manage AI Risk After Anthropic IPO
+- [+1] 3 Indian Growth Stocks Retail Investors Are Watching For AI And Infrastructure Exposure
+- [+0] 3 AI Infrastructure Stocks to Watch Before TSMC Earnings

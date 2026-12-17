@@ -1,53 +1,53 @@
-# Scan 2026-12-16 21:04 UTC
-Universo: 2842 | con datos y liquidez: 925 | análisis completo: 40
+# Scan 2026-12-17 01:49 UTC
+Universo: 2842 | con datos y liquidez: 1823 | análisis completo: 40
 
 | # | Ticker | Rec | Score | Téc | Fund | Noticias | 3M | 1A |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 2121 JP | COMPRA FUERTE | +0.69 | +0.80 | +0.67 | +0.50 | +23% | +52% |
-| 2 | 3692 HK | COMPRA FUERTE | +0.69 | +0.80 | +0.83 | +0.20 | +6% | -14% |
-| 3 | 6814 JP | COMPRA FUERTE | +0.65 | +0.80 | +0.83 | +0.00 | +3% | -10% |
-| 4 | 9697 JP | COMPRA FUERTE | +0.65 | +0.80 | +0.60 | +0.40 | +5% | +21% |
-| 5 | ANET US | COMPRA FUERTE | +0.61 | +0.80 | +0.60 | +0.20 | +2% | +62% |
-| 6 | LTM CI | COMPRA FUERTE | +0.59 | +0.80 | +0.50 | +0.30 | +8% | +7% |
-| 7 | 6465 JP | COMPRA FUERTE | +0.58 | +0.80 | +0.33 | +0.50 | +3% | +6% |
-| 8 | CORONA IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +22% | +0% |
-| 9 | 300 HK | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +4% | +19% |
-| 10 | 281820 KS | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +65% | +177% |
-| 11 | ABB IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +1% | +46% |
-| 12 | 9202 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.50 | +0.10 | +18% | +22% |
-| 13 | 9142 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.33 | +0.33 | +9% | -1% |
-| 14 | 6845 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +14% | +16% |
-| 15 | ILC CI | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +10% | +64% |
-| 16 | 5101 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +10% | +23% |
-| 17 | 4681 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +5% | -2% |
-| 18 | AETHER IN | COMPRA FUERTE | +0.52 | +0.80 | +0.17 | +0.50 | +15% | +123% |
-| 19 | LTM IN | COMPRA FUERTE | +0.51 | +0.80 | +0.33 | +0.14 | +3% | -27% |
-| 20 | 2371 JP | COMPRA | +0.50 | +0.80 | +0.33 | +0.11 | +2% | +67% |
-| 21 | 2412 TT | COMPRA | +0.50 | +0.80 | +0.33 | +0.10 | +23% | +38% |
-| 22 | COFORGE IN | COMPRA | +0.49 | +0.80 | +0.17 | +0.33 | +25% | +16% |
-| 23 | TECHM IN | COMPRA | +0.48 | +0.80 | +0.33 | +0.00 | +27% | +26% |
-| 24 | 9024 JP | COMPRA | +0.48 | +0.80 | +0.33 | +0.00 | +2% | -23% |
-| 25 | ECL CI | COMPRA | +0.48 | +0.80 | +0.33 | +0.00 | +15% | +56% |
+| 1 | JYOTICNC IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +16% | +22% |
+| 2 | DSY SJ | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +6% | +26% |
+| 3 | CORONA IN | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +22% | +0% |
+| 4 | SHP SJ | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +11% | +33% |
+| 5 | 2659 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +0% | +21% |
+| 6 | AETHER IN | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +15% | +123% |
+| 7 | 8130 JP | COMPRA | +0.46 | +0.80 | +0.00 | +0.50 | +6% | +11% |
+| 8 | 4046 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +2% | -5% |
+| 9 | 9042 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +9% | +33% |
+| 10 | COFORGE IN | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +25% | +16% |
+| 11 | 064400 KS | COMPRA | +0.42 | +0.80 | +0.00 | +0.30 | +36% | +47% |
+| 12 | MEDANTA IN | COMPRA | +0.41 | +0.80 | +0.00 | +0.25 | +4% | +31% |
+| 13 | IBM US | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +13% | -12% |
+| 14 | 1934 JP | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +5% | +4% |
+| 15 | 9202 JP | COMPRA | +0.38 | +0.80 | +0.00 | +0.10 | +19% | +23% |
+| 16 | 6701 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +20% | -5% |
+| 17 | 5032 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +6% | -43% |
+| 18 | 7780 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +24% | +36% |
+| 19 | 8012 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +11% | +40% |
+| 20 | 6473 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +6% | +29% |
+| 21 | 2207 TT | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +3% | -3% |
+| 22 | 4686 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +14% | -3% |
+| 23 | 6690 HK | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +7% | -11% |
+| 24 | 2760 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +6% | +41% |
+| 25 | 4095 JP | COMPRA | +0.36 | +0.80 | +0.00 | +0.00 | +4% | +33% |
 
 ## Rebalanceo sugerido
 ```
 ÓRDENES (monto en USD):
   RECORTAR DVN US      $      11,904   20.7% -> 19.5%
-  COMPRAR  300 HK      $     100,000   COMPRA FUERTE, score +0.68
-  COMPRAR  2121 JP     $     100,000   COMPRA FUERTE, score +0.69
-  COMPRAR  281820 KS   $      34,523   COMPRA FUERTE, score +0.91
-  COMPRAR  3692 HK     $      74,476   COMPRA FUERTE, score +0.69
-  COMPRAR  6814 JP     $      49,743   COMPRA FUERTE, score +0.65
+  COMPRAR  SHP SJ      $      95,251   COMPRA FUERTE, score +0.56
+  COMPRAR  JYOTICNC IN $      40,753   COMPRA FUERTE, score +0.56
+  COMPRAR  DSY SJ      $      80,758   COMPRA FUERTE, score +0.56
+  COMPRAR  CORONA IN   $      52,194   COMPRA FUERTE, score +0.56
+  COMPRAR  2659 JP     $      89,785   COMPRA FUERTE, score +0.56
 
 CARTERA RESULTANTE:
   DVN US      $     195,000   19.5%
   AAPL US     $     101,664   10.2%
-  300 HK      $     100,000   10.0%
-  2121 JP     $     100,000   10.0%
-  3692 HK     $      74,476    7.4%
-  6814 JP     $      49,743    5.0%
+  SHP SJ      $      95,251    9.5%
+  2659 JP     $      89,785    9.0%
+  DSY SJ      $      80,758    8.1%
+  CORONA IN   $      52,194    5.2%
+  JYOTICNC IN $      40,753    4.1%
   TBBB US     $      39,426    3.9%
-  281820 KS   $      34,523    3.5%
   MSFT US     $      29,352    2.9%
   MELI UW     $      28,013    2.8%
   2914 JP     $      24,990    2.5%
