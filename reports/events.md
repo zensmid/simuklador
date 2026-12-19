@@ -1,71 +1,71 @@
-# Contexto 2026-12-18 17:44 UTC
+# Contexto 2026-12-19 00:27 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
 |---|---|---|---|
-| S&P 500 | 7,288.60 | +1.28% | -0.5% |
-| Nasdaq | 24,741.62 | +1.32% | +1.3% |
-| VIX | 17.90 | -12.17% | -37.1% |
-| 10Y UST | 4.98 | +0.28% | -1.6% |
-| Dólar (DXY) | 106.32 | +0.25% | +2.4% |
-| Petróleo WTI | 81.12 | -0.48% | -2.6% |
-| Oro | 3,668.00 | -1.78% | -2.0% |
-| Cobre | 5.45 | +0.63% | -3.8% |
-| Bitcoin | 45,689.98 | +2.05% | -23.7% |
-| USD/JPY | 161.62 | -0.33% | +1.4% |
-| USD/KRW | 1,341.59 | -0.86% | +0.8% |
-| USD/INR | 92.29 | +0.22% | -1.3% |
+| S&P 500 | 7,301.33 | +1.46% | -0.3% |
+| Nasdaq | 24,888.18 | +1.92% | +1.9% |
+| VIX | 17.39 | -14.67% | -38.9% |
+| 10Y UST | 4.98 | +0.16% | -1.7% |
+| Dólar (DXY) | 106.44 | +0.37% | +2.5% |
+| Petróleo WTI | 81.05 | -0.56% | -2.7% |
+| Oro | 3,675.10 | -1.59% | -1.8% |
+| Cobre | 5.47 | +1.02% | -3.4% |
+| Bitcoin | 45,857.06 | +2.42% | -23.4% |
+| USD/JPY | 161.50 | -0.40% | +1.3% |
+| USD/KRW | 1,338.80 | -1.06% | +0.6% |
+| USD/INR | 92.30 | +0.22% | -1.3% |
 | Nikkei | 59,765.96 | +2.99% | +1.5% |
 | Kospi | 5,153.66 | +2.26% | +1.7% |
 | Hang Seng | 21,872.67 | -0.38% | -6.1% |
-| Nifty | 25,728.55 | +0.27% | +2.0% |
+| Nifty | 25,660.25 | -0.03% | +1.1% |
 | Taiwan | 38,267.23 | +3.80% | -4.8% |
 | Jakarta | 5,061.28 | -0.29% | -3.6% |
-| MSCI EM (EEM) | 57.12 | -0.71% | +0.1% |
+| MSCI EM (EEM) | 57.05 | -0.83% | -0.0% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| V US | 2027-01-26 | 39 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 458.29 (+7%) |
-| MSFT US | 2027-01-27 | 40 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.70 (+42%) |
-| MA US | 2027-01-28 | 40 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 733.46 (+11%) |
-| TSLA US | 2027-01-27 | 40 | 0.51 | +0.2%, -15.6%, -3.3%, -3.3% | 406.72 (+4%) |
-| AAPL US | 2027-01-28 | 41 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+4%) |
-| LLY US | 2027-02-03 | 46 | 11.25 | +10.0%, +6.8%, +13.2%, +1.7% | 1528.23 (+17%) |
-| AMZN US | 2027-02-04 | 48 | 2.39 | -5.6%, +19.8%, +2.1%, -9.7% | 327.20 (+24%) |
+| V US | 2027-01-26 | 38 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 458.29 (+7%) |
+| MSFT US | 2027-01-27 | 39 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.70 (+40%) |
+| TSLA US | 2027-01-27 | 39 | 0.51 | +0.2%, -15.6%, -3.3%, -3.3% | 406.72 (+3%) |
+| 9697 JP | 2027-01-27 | 39 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4855.88 (+6%) |
+| AAPL US | 2027-01-28 | 40 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+4%) |
+| MA US | 2027-01-28 | 40 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 733.46 (+12%) |
+| 6861 JP | 2027-01-28 | 40 | 83.53 | -1.5%, +4.6%, +15.3%, -3.2% | 19502.50 (+27%) |
+| LLY US | 2027-02-03 | 46 | 11.25 | +10.0%, +6.8%, +13.2%, +1.7% | 1528.23 (+16%) |
+| AMZN US | 2027-02-04 | 47 | 2.39 | -5.6%, +19.8%, +2.1%, -9.7% | 327.20 (+24%) |
+| 6448 JP | 2027-02-05 | 48 | 75.40 | +7.5%, +11.8%, +11.6%, -4.8% | 4700.00 (+3%) |
 | 2914 JP | 2027-02-10 | 53 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6853.67 (+15%) |
-| DVN US | 2027-02-16 | 60 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+41%) |
+| DVN US | 2027-02-16 | 59 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+42%) |
 | WMT US | 2027-02-18 | 61 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+12%) |
 | ABB IN | 2027-02-18 | 61 | 16.29 | -0.4%, +4.2%, -11.1%, +1.8% | 7281.59 (-3%) |
-| MELI UW | 2027-02-25 | 69 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+46%) |
-| MP US | 2027-02-25 | 69 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+84%) |
-| COST US | 2027-03-04 | 76 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+8%) |
-| TBBB US | 2027-03-10 | 82 | -1.24 | +11.3%, +18.7%, +0.6%, -5.7% | 69.85 (+6%) |
+| MELI UW | 2027-02-25 | 68 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+46%) |
+| MP US | 2027-02-25 | 68 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+79%) |
+| COST US | 2027-03-04 | 75 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+7%) |
+| TBBB US | 2027-03-10 | 81 | -1.24 | +11.3%, +18.7%, +0.6%, -5.7% | 69.79 (+6%) |
 | 1919 HK | 2027-03-18 | 89 | n/d | n/d | 17.14 (-0%) |
+| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+15%) |
 | 028050 KS | n/d | - | n/d | -1.3%, -2.2%, -9.5%, -0.8% | 79761.91 (+11%) |
-| 5032 JP | n/d | - | n/d | +10.1%, -18.7%, -16.8%, -18.5% | 4377.50 (+31%) |
-| CORONA IN | n/d | - | n/d | -2.1%, +0.7%, -4.7% | 2494.67 (-7%) |
-| LTM CI | n/d | - | n/d | +6.2%, +0.0%, +11.3%, -5.8% | 33.53 (+32%) |
+| LTM CI | n/d | - | n/d | +6.2%, +0.0%, +11.3%, -5.8% | 33.47 (+32%) |
 | ACES IJ | n/d | - | n/d | +2.5%, -0.6%, +0.0%, -2.2% | 486.00 (+29%) |
 | 192820 KS | n/d | - | n/d | +2.9%, -0.8%, -0.7%, +2.0% | 347000.00 (-0%) |
-| 181710 KS | n/d | - | n/d | -3.0%, +3.7%, -1.6%, -1.4% | 91750.00 (+40%) |
-| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+15%) |
 
 ## Titulares recientes
 ### DVN US
+- [+1] Bright Horizon Energy or Devon Energy: Only One Gets My Dividend Dollars for the Next 10 Years
 - [+0] Crescent Energy: 3 Key Takeaways for Long-Term Investors
 - [+1] Thursday’s Biggest Dividend Stock Calls From Wall Street: Microsoft, Wells Fargo, Devon Energy and More
 - [+0] Why Is Devon Energy Stock Gaining Today?
 - [-1] 3 Oil And Gas Stocks Retail Investors Are Watching As Crude Risk Returns
 - [+1] Devon Energy (DVN) Following Its Conference Spotlight And Earnings Beat Looks Undervalued
-- [+0] Devon Energy (DVN) Stock Still Looks Like A Bargain As Shares Pulled Back
 ### AAPL US
-- [+1] Wall Street stocks rally rolls on
-- [+0] Alphabet Stock: What Is Behind Thursday's Move?
-- [+0] TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock?
-- [+0] MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal
-- [+0] Is Symbotic's Walmart Exposure a Concern for Investors?
-- [+0] Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This Much by the End of 2027
+- [+1] Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?
+- [+0] Apple and 4 More Stocks Get Analyst Attention
+- [+1] SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?
+- [+0] Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement
+- [+0] If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth
+- [+1] US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High
 ### TBBB US
 - [+0] Flat Market? Rule Breakers Want Stocks That Ran!
 - [+1] APi Group And 2 Other Insider Backed Growth Stocks
@@ -74,12 +74,12 @@
 - [+0] BBB Foods Same-Store Sales Jump 20.5%: Rapid Earnings Reaction
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
+- [+0] Hedge Funds’ 5 Favorite Stocks Right Now
+- [+1] SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?
+- [+0] Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement
+- [+0] IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail
+- [+0] “I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose
 - [+0] Microsoft Stock Named Top Large-Cap Pick For 2027
-- [+0] “The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay
-- [+0] Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
-- [+0] ARM's Expanding AI Opportunity: Is the Stock Still a Hold?
-- [+0] Bill Ackman Says Stocks Are “Stupid Cheap.” Wall Street’s AI Panic Has Created the Best Buying Opportunity in 6 Years.
-- [+0] Top strategist picks Amazon over Nvidia for 2027
 ### MELI UW
 - [+0] MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.
 - [+1] 2 Unstoppable Growth Stocks to Buy in December's Market Sell-Off
@@ -102,40 +102,40 @@
 - [+0] MP Materials (MP) After Pentagon Backing Is The Rare Earth Story Still A Bargain
 - [+0] What the Pentagon's Reported Waiver Plan Means for MP Materials and USA Rare Earth
 ### LLY US
-- [+0] Novo to undercut Lilly on price with new obesity drug
-- [+0] Eli Lilly and Novo Nordisk Stock Fans Have a Major Development to Watch
-- [+0] Novo Nordisk's New Weight-Loss Shot Got FDA Approval. Its Stock is Still Falling.
+- [-1] Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanley Sees 35% Upside
+- [+0] Big Pharma Is Betting on AI. It Still Needs a Dose of Reality.
+- [+0] Health Care Roundup: Market Talk
+- [+0] Eli Lilly (LLY) Could Be 10% Undervalued As AI Research Deal Meets Valuation Gap
 - [+1] Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.
-- [-1] Why Novo’s Next-Generation Weight-Loss Drug Isn’t the Hail Mary It Needs
-- [+0] Is MTUM's 22% Dip a Chance to Buy More?
+- [+0] Sector Update: Healthcare Stocks Rise Late Afternoon
 ### V US
+- [+0] What Visa (V) Got for Roughly $2.4 Billion
+- [+0] Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys
+- [+1] Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
+- [+1] Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
+- [+0] 5 Core Stocks Every Investor Should Own in 2027 and Beyond
 - [+0] Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio
-- [+0] XLF's Six Banks Could Cost $191,000 Per $1 Million
-- [+0] Visa (V) Reaches 1 Billion Tap To Phone Payments As AI Commerce Scales
-- [+0] How Investors Are Reacting To Visa (V) AI Payments Expansion
-- [+0] Mastercard Is 22% of Akre Capital’s $4.46 Billion ETF After a 12% Trim
-- [+0] 3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027
 ### MA US
+- [+0] Mastercard (MA) Stock Looks Undervalued On Its 87% Five Year Run
+- [+0] Why Guggenheim Started Mastercard (MA) at Buy
+- [+1] Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
+- [+1] Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
 - [+0] XLF's Six Banks Could Cost $191,000 Per $1 Million
 - [+0] American Express vs. Mastercard: Which Stock Is a Better Buy for 2027?
-- [+0] Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?
-- [+0] Mastercard Is 22% of Akre Capital’s $4.46 Billion ETF After a 12% Trim
-- [+0] Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?
-- [+0] What Is Mastercard Building That Could Lift The Stock?
 ### WMT US
+- [+0] Kroger to hire former Walmart executive as chief merchant officer, WSJ reports
+- [+0] We Priced 27 Groceries at Walmart vs. Target — Here’s Where Target Won
+- [-1] “Block This Merger Now”: Schumer Pushes the FTC on DoorDash’s Instacart Deal. Is DoorDash’s Grocery Push at Risk?
+- [+0] Your Bank Knows What You Bought, Here Come The Ads
 - [+0] Citi’s top broadlines & hardlines picks for 2027
 - [+0] The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
-- [+0] Here are the biggest South Florida industrial leases of 2026
-- [+0] Andy Jassy Says Amazon Will “Almost Surely” Move NYC Deliveries Out. Now That the Bill Passed, Who Pays?
-- [+0] Should You Buy Cheap Target Stock At This Price?
-- [+0] Is Symbotic's Walmart Exposure a Concern for Investors?
 ### TSLA US
-- [-1] DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns
-- [+0] Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids
-- [+0] Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.
-- [+0] Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Against Tesla While Pitching Him on Philanthropy
-- [+0] Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review
-- [+0] Another Threat to Its Future, Tesla Robotaxi Crash
+- [-1] TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside
+- [+0] Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market
+- [+0] Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys
+- [+0] Tesla Cybercab Crash Is a Trillion-Dollar Issue
+- [+0] ‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD
+- [+0] Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”
 ### 1919 HK
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 - [+0] Is China Cosco (CICOY) Stock Outpacing Its Transportation Peers This Year?
@@ -144,25 +144,32 @@
 - [+1] Cosco profit rockets 81% as ocean freight revenue climbs in Q3
 - [+0] COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Reasonable After A 246% Five Year Run
 ### COST US
+- [+0] Costco, Sam’s Club finally agree on key store policy
 - [+1] Earnings Beat Tests The Costco Stock Case
 - [+1] Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.
 - [+0] What Could Stall Costco Stock's Run?
 - [+0] Bear of the Day: The Lovesac Company (LOVE)
 - [+0] Costco Stock Has One Thing Left To Prove
-- [+1] Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027
+### 281820 KS
+- [+1] Exploring 3 Undiscovered Gems with Strong Potential
 ### 028050 KS
 - [+1] Samsung E&A wins $3.5bn contract for Saudi Arabia fertiliser plant
 ### AMZN US
 - [+1] Is the stock market rally a trap for investors? Is the Nike turnaround an illusion?
 - [+0] Will NYC's new delivery rules drive up Amazon prices?
 - [+0] NYC passes Mamdani-backed bill that Amazon said will make it move delivery operations out of the city
-- [+0] The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
-- [+0] Andy Jassy Says Amazon Will “Almost Surely” Move NYC Deliveries Out. Now That the Bill Passed, Who Pays?
-- [+0] SpaceX goes for first-ever Starship double rocket catch this weekend
+- [+0] Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer.
+- [+0] Hedge Funds’ 5 Favorite Stocks Right Now
+- [+1] SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?
+### 9697 JP
+- [+0] Are Consumer Discretionary Stocks Lagging  Cintas (CTAS) This Year?
+- [+0] Are Consumer Discretionary Stocks Lagging  Academy Sports and Outdoors (ASO) This Year?
+- [+1] Disney Q4 Earnings Beat Estimates, Revenues Rise Y/Y
+- [+0] Capcom (TSE:9697) Stock Looks Fully Valued As Its 220% Run Continues
+- [+0] Is Academy Sports and Outdoors (ASO) Stock Outpacing Its Consumer Discretionary Peers This Year?
+- [+1] Capcom (TSE:9697) After Strong Results And A Higher Dividend Looks Fully Valued
 ### ABB IN
 - [+1] ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
-### CORONA IN
-- [+1] Corona Remedies Ltd (NSE:CORONA) (Q2 2027) Earnings Call Highlights: 22% Revenue Growth ...
 ### LTM CI
 - [+1] LATAM Airlines Group Sees EBITDA Above $4.05 Billion Despite Fuel Cost Surge
 - [+0] LATAM (LTM) Moves 9.8% Higher: Will This Strength Last?
@@ -170,8 +177,13 @@
 - [+0] Copa Holdings' November 2026 Traffic Improves Year Over Year
 - [+0] LATAM Airlines November 2026 Traffic Improves Year Over Year
 - [+0] Avianca Cargo names replacement CEO for departed Diego Elias
-### 181710 KS
-- [+1] NHN (XKRX:181710) (Q3 2026) Earnings Call Highlights: Operating Profit Doubles as Payments and ...
-- [+1] NHN (XKRX:181710) (Q2 2026) Earnings Call Highlights: Record Revenue and Operating Profit ...
-### 281820 KS
-- [+1] Exploring 3 Undiscovered Gems with Strong Potential
+### 6448 JP
+- [+0] 3 Undervalued Stocks Trading Up To 36% Below Cash Flow Value
+- [+0] Brother Industries (TSE:6448) Stock Could Be 34% Undervalued On Cash Flow
+### 6861 JP
+- [+0] Keyence (TSE:6861) Stock Could Sit Above Fair Value On Earnings
+- [+0] Keyence (TSE:6861) Stock Price Meets A Q2 Earnings Valuation Reckoning
+- [+0] Keyence (TSE:6861) Could Be 70% Overvalued As Valuation Questions Build
+- [+0] Keyence (TSE:6861) Stock Looks Overvalued On Current Earnings
+- [+0] Are Industrial Products Stocks Lagging  Keyence (KYCCF) This Year?
+- [+0] Is Enersys (ENS) Outperforming Other Industrial Products Stocks This Year?
