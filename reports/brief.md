@@ -1,3 +1,3 @@
-# Briefing 2026-12-21 21:06 UTC
+# Briefing 2026-12-22 02:40 UTC
 
 _Sin ANTHROPIC_API_KEY: solo contexto de datos._
