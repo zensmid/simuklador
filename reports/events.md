@@ -1,4 +1,4 @@
-# Contexto 2026-12-22 02:40 UTC
+# Contexto 2026-12-22 04:16 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
@@ -7,49 +7,49 @@
 | Nasdaq | 25,017.28 | +0.52% | +4.8% |
 | VIX | 17.00 | -2.24% | -52.6% |
 | 10Y UST | 5.01 | +0.62% | -0.8% |
-| Dólar (DXY) | 106.25 | -0.04% | +2.3% |
-| Petróleo WTI | 81.50 | +0.31% | -2.1% |
-| Oro | 3,632.80 | -1.23% | -1.4% |
-| Cobre | 5.50 | +2.15% | -2.2% |
-| Bitcoin | 45,467.25 | -2.02% | -23.6% |
-| USD/JPY | 161.75 | +0.04% | +1.8% |
-| USD/KRW | 1,337.70 | -0.35% | -0.5% |
-| USD/INR | 92.30 | +0.01% | -1.1% |
-| Nikkei | 61,489.32 | +0.08% | +9.0% |
-| Kospi | 5,197.12 | -1.76% | +10.4% |
-| Hang Seng | 22,328.41 | +0.51% | -0.2% |
-| Nifty | 25,562.55 | -0.65% | +0.2% |
-| Taiwan | 39,226.63 | -0.74% | +6.6% |
-| Jakarta | 5,171.04 | -0.40% | -0.9% |
+| Dólar (DXY) | 106.24 | -0.04% | +2.3% |
+| Petróleo WTI | 81.38 | +0.16% | -2.2% |
+| Oro | 3,623.90 | -1.47% | -1.7% |
+| Cobre | 5.48 | +1.79% | -2.6% |
+| Bitcoin | 45,773.36 | -1.36% | -23.1% |
+| USD/JPY | 161.65 | -0.03% | +1.7% |
+| USD/KRW | 1,339.66 | -0.20% | -0.3% |
+| USD/INR | 92.46 | +0.17% | -0.2% |
+| Nikkei | 61,145.75 | -0.48% | +8.3% |
+| Kospi | 5,184.85 | -1.99% | +10.1% |
+| Hang Seng | 22,262.57 | +0.22% | -0.5% |
+| Nifty | 25,423.20 | -0.55% | -1.5% |
+| Taiwan | 39,003.88 | -1.31% | +6.0% |
+| Jakarta | 5,160.14 | -0.61% | -1.1% |
 | MSCI EM (EEM) | 57.54 | +0.86% | +2.8% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
+| BHEL IN | 2027-01-19 | 28 | 2.17 | -1.8%, +1.3%, +6.4%, -5.7% | 436.79 (-2%) |
 | V US | 2027-01-26 | 35 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 460.55 (+6%) |
 | MSFT US | 2027-01-27 | 36 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.14 (+38%) |
 | TSLA US | 2027-01-27 | 36 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 406.91 (+4%) |
+| LMW IN | 2027-01-27 | 36 | n/d | -3.7%, +1.3%, -2.9%, -0.2% | 13672.00 (-25%) |
 | AAPL US | 2027-01-28 | 37 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+2%) |
 | MA US | 2027-01-28 | 37 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 734.78 (+12%) |
-| 4373 JP | 2027-01-28 | 37 | n/d | n/d | 1480.00 (+9%) |
 | LLY US | 2027-02-03 | 43 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | 1531.43 (+17%) |
 | 8001 JP | 2027-02-05 | 45 | 21.21 | +5.5%, -1.7%, +3.7%, +1.7% | 2690.00 (+14%) |
+| 4540 JP | 2027-02-09 | 49 | 90.93 | +4.5%, -1.1%, +11.1%, -4.0% | 4308.00 (+6%) |
 | 2914 JP | 2027-02-10 | 50 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6853.67 (+15%) |
+| SHOP CN | 2027-02-10 | 50 | 0.62 | -2.3%, +19.0%, -16.8%, -12.7% | 227.29 (-9%) |
+| 5105 JP | 2027-02-12 | 52 | 142.79 | -3.5%, -10.0%, -3.6%, -3.8% | 4315.83 (+4%) |
 | DVN US | 2027-02-16 | 56 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+38%) |
 | WMT US | 2027-02-18 | 58 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+12%) |
-| ABB IN | 2027-02-18 | 58 | 16.29 | -0.4%, +4.2%, -11.1%, +1.8% | 7314.39 (-3%) |
 | MELI UW | 2027-02-25 | 65 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+43%) |
 | MP US | 2027-02-25 | 65 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+76%) |
 | COST US | 2027-03-04 | 72 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+8%) |
-| TBBB US | 2027-03-10 | 78 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.37 (+11%) |
+| TBBB US | 2027-03-10 | 78 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.36 (+11%) |
 | 1919 HK | 2027-03-18 | 86 | n/d | n/d | 17.14 (-4%) |
-| 3968 HK | 2027-03-29 | 97 | 1.48 | +0.5%, +2.9%, -4.7%, +0.8% | 61.73 (+18%) |
-| 1288 HK | 2027-03-30 | 98 | 0.34 | -1.5%, +1.7%, -1.5%, +3.5% | 7.16 (+6%) |
-| 028050 KS | n/d | - | n/d | -1.3%, -2.2%, -9.5%, -0.8% | 79761.91 (+10%) |
-| CGCL IN | n/d | - | n/d | n/d | 261.43 (+10%) |
+| 7283 JP | n/d | - | n/d | +3.0% | 2700.00 (+28%) |
+| 6446 TT | n/d | - | n/d | +0.8%, -1.0%, +5.6%, -2.8% | 1481.27 (+11%) |
+| 4046 JP | n/d | - | n/d | n/d | 2360.00 (+16%) |
 | BSE IN | n/d | - | n/d | +5.5%, -1.1%, +1.4%, +9.6% | 4347.48 (+1%) |
-| CORONA IN | n/d | - | n/d | -2.1%, +0.7%, -4.7% | 2494.67 (-6%) |
-| ILC CI | n/d | - | n/d | n/d | 30000.00 (+15%) |
 
 ## Titulares recientes
 ### DVN US
@@ -135,7 +135,7 @@
 - [+0] See The Metropolitan, the redevelopment of Metrocenter
 - [+1] Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism
 - [+0] SpaceX launches Starship 16 following fuel leak delay
-- [+0] $500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years
+- [+0] A $40 Million Reason to Buy Tesla Stock Today
 ### 1919 HK
 - [+0] 3 Shipping Stocks Retail Investors Are Watching as Global Trade Flows Reset
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
@@ -150,37 +150,42 @@
 - [+1] Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?
 - [+1] Should You Buy Walmart for Digital Growth Despite Its Premium Price?
 - [+1] Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?
-### 028050 KS
-- [+1] Samsung E&A wins $3.5bn contract for Saudi Arabia fertiliser plant
-### CGCL IN
-- [+1] Capri Global Capital Ltd (BOM:531595) (Q2 2027) Earnings Call Highlights: Record Profit of Rs. ...
-- [+1] Capri Global Capital Ltd (BOM:531595) Q1 2027 Earnings Call Highlights: Record Profit Growth ...
-- [+1] Capri Global Capital Ltd (BOM:531595) Q3 2026 Earnings Call Highlights: Record Profit and ...
-### 4373 JP
-- [+0] Simplex Holdings (TSE:4373) Stock Could Be 13% Rich On Cash Flow
-- [+0] Simplex Holdings (TSE:4373) Stock Price Chases Q2 Earnings As Margins Tighten
-- [+0] Simplex Holdings (TSE:4373) Stock Could Be Pricey On Cash Flow Assumptions
-- [+1] High Growth Tech Stocks Including Simplex Holdings And Two Others
-### BSE IN
-- [+0] What BSE Doubters Overlooked
-- [+0] 3 Indian Brokerage Stocks Exposed To AI Driven Market Volatility
-- [+0] What BSE Doubters Overlooked
-- [+0] 3 Financial Stocks Retail Investors May Watch After Nvidia Stock Fell 10%
-- [+1] BSE Ltd (NSE:BSE) (Q2 2027) Earnings Call Highlights: Record IPO Haul and 53% Profit Surge
-- [+0] The Bet BSE Holders Made
-### 1288 HK
-- [+0] Should Value Investors Buy Agri Bank China (ACGBY) Stock?
-- [+0] Are Finance Stocks Lagging  Agri Bank China (ACGBY) This Year?
-- [+0] 3 Asian Bank Stocks Retail Investors Are Watching After The Fed Rate Signal
-- [+0] Agricultural Bank Of China (SEHK:1288) Stock Still Looks Like A Bargain
-- [+0] Is Agri Bank China (ACGBY) Stock Outpacing Its Finance Peers This Year?
-- [+0] Are Investors Undervaluing Agri Bank China (ACGBY) Right Now?
-### ABB IN
-- [+1] ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
-### CORONA IN
-- [+1] Corona Remedies Ltd (NSE:CORONA) (Q2 2027) Earnings Call Highlights: 22% Revenue Growth ...
-### 3968 HK
-- [+0] Visa Enables Apple Pay Support for Chinese Visa Cardholders
+### LMW IN
+- [+1] LMW Ltd (BOM:500252) Q1 2027 Earnings Call Highlights: Revenue Surge and Strategic Expansion ...
+- [+1] LMW Ltd (BOM:500252) Q3 2026 Earnings Call Highlights: Navigating Challenges with Strategic Growth
+### 7283 JP
+- [+1] Celanese Expands Automotive Reach as Aisan Chooses CO2-Based POM
+### 6446 TT
+- [+1] High Growth Tech Stocks To Watch In Asia June 2026
+- [+1] High Growth Tech Stocks in Asia to Watch in June 2026
+- [+1] High Growth Tech Stocks in Asia Including Suzhou TFC Optical Communication
+- [+1] High Growth Tech Stocks In Asia To Watch May 2026
+- [+1] 3 High Growth Tech Stocks in Asia for Potential Opportunities
+- [+1] High Growth Tech Stocks In Asia To Watch May 2026
+### 4540 JP
+- [+1] Is Higher Dividend Payout Altering The Investment Case For Tsumura (TSE:4540)?
+- [+0] Tsumura (TSE:4540) Is Getting Fresh Attention, What Is Behind It?
+### SHOP CN
+- [+1] Global-e Online's 2027 Outlook: Profit Rises, Moat Widens, and Shopify Partnership Deepens
+- [+0] OpenAI to give select clients access to unreleased AI models
+- [+0] Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech
+- [+1] FCL-X Fire & Safety Inc. Expands E-Commerce Distribution to Walmart Marketplace for Lithium-Ion Battery Fire Extinguishers (TSXV:FCLX)
+- [+0] Snowflake Stock And 2 US Software Names Investors Are Rechecking As Rates Stay Higher
+- [+0] If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On
+### BHEL IN
+- [+1] Azad Engineering Ltd (NSE:AZAD) (Q2 2027) Earnings Call Highlights: Record Revenue of Rs 187. ...
+- [+0] thyssenkrupp nucera AG & Co (THYKF) (Q3 2026) Earnings Call Highlights: Strategic Pivot to ...
+- [+1] GE Power India Ltd (BOM:532309) Q3 2026 Earnings Call Highlights: Strong Profit Growth Amid ...
+- [+0] Synergy Green Industries Ltd (BOM:541929) Q3 2026 Earnings Call Highlights: Expansion Plans and ...
+- [+0] Adani secures Japanese funding for India’s green energy corridor
+### 4046 JP
+- [+0] Osaka Soda (TSE:4046) Stock Looks Undervalued After Its 259% Five Year Run
+- [+1] Can Osaka Soda (TSE:4046) Still Trade At A Discount After Its Buyback?
+- [+0] Is Osaka Soda (TSE:4046) Cheap Given Its Cash Flow Outlook?
+### 5105 JP
+- [+0] Toyo Tire (TSE:5105) Stock Trades At A Discount As Its 179% Run Continues
+- [+0] Is Toyo Tire (TSE:5105) Below Fair Value After A 188% Run?
+- [+1] 3 Asian Dividend Stocks To Consider For Your Portfolio
 ### 8001 JP
 - [+1] Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally
 - [+0] ITOCHU (TSE:8001) Stock Looks Fully Valued As Its 291% Run Continues
@@ -188,3 +193,10 @@
 - [+0] Berkshire Hathaway Deepens Japan Focus With Fresh Yen Bond Plans
 - [+1] Itochu posts record first-half profit, maintains full-year forecast
 - [+0] Are Retail-Wholesale Stocks Lagging  Itochu (ITOCY) This Year?
+### BSE IN
+- [+0] What BSE Doubters Overlooked
+- [+0] 3 Indian Brokerage Stocks Exposed To AI Driven Market Volatility
+- [+0] What BSE Doubters Overlooked
+- [+0] 3 Financial Stocks Retail Investors May Watch After Nvidia Stock Fell 10%
+- [+1] BSE Ltd (NSE:BSE) (Q2 2027) Earnings Call Highlights: Record IPO Haul and 53% Profit Surge
+- [+0] The Bet BSE Holders Made
