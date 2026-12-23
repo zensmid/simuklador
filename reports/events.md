@@ -1,4 +1,4 @@
-# Contexto 2026-12-23 01:20 UTC
+# Contexto 2026-12-23 03:41 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
@@ -7,49 +7,49 @@
 | Nasdaq | 24,745.98 | -1.08% | +9.4% |
 | VIX | 17.35 | +2.06% | -34.8% |
 | 10Y UST | 5.01 | +0.02% | +2.0% |
-| Dólar (DXY) | 106.18 | +0.02% | +2.3% |
-| Petróleo WTI | 84.11 | +2.65% | +0.2% |
-| Oro | 3,610.40 | -0.70% | +2.7% |
-| Cobre | 5.47 | +1.07% | -0.1% |
-| Bitcoin | 47,392.93 | +5.35% | -20.5% |
-| USD/JPY | 161.66 | -0.02% | +1.7% |
-| USD/KRW | 1,336.31 | +0.36% | -0.4% |
-| USD/INR | 92.78 | +0.44% | -0.1% |
-| Nikkei | 60,760.07 | -1.10% | +7.7% |
-| Kospi | 5,263.39 | -0.51% | +11.8% |
-| Hang Seng | 22,214.80 | +0.95% | -0.9% |
-| Nifty | 25,562.55 | -0.65% | +0.2% |
-| Taiwan | 38,337.46 | -2.99% | +4.1% |
-| Jakarta | 5,191.83 | +0.01% | +0.9% |
+| Dólar (DXY) | 106.20 | +0.04% | +2.3% |
+| Petróleo WTI | 83.91 | +2.40% | -0.1% |
+| Oro | 3,613.70 | -0.61% | +2.8% |
+| Cobre | 5.44 | +0.51% | -0.6% |
+| Bitcoin | 47,046.30 | +4.58% | -21.1% |
+| USD/JPY | 161.63 | -0.04% | +1.6% |
+| USD/KRW | 1,337.56 | +0.45% | -0.3% |
+| USD/INR | 92.99 | +0.66% | +0.1% |
+| Nikkei | 60,258.26 | -1.92% | +6.8% |
+| Kospi | 5,190.69 | -1.88% | +10.2% |
+| Hang Seng | 22,709.50 | +2.23% | +1.5% |
+| Nifty | 25,411.25 | -0.59% | -1.5% |
+| Taiwan | 37,382.07 | -5.41% | +1.5% |
+| Jakarta | 5,221.07 | +0.56% | +0.1% |
 | MSCI EM (EEM) | 57.54 | +0.86% | +2.8% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
+| 6814 JP | 2027-01-08 | 16 | n/d | +15.6% | 11150.00 (+25%) |
 | V US | 2027-01-26 | 34 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 460.55 (+5%) |
 | MSFT US | 2027-01-27 | 35 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 634.14 (+38%) |
 | TSLA US | 2027-01-27 | 35 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 407.37 (+4%) |
 | AAPL US | 2027-01-28 | 36 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+3%) |
 | MA US | 2027-01-28 | 36 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 734.78 (+10%) |
-| 1878 JP | 2027-01-29 | 37 | 65.09 | +10.0%, -7.5%, +0.2%, +4.7% | 3558.75 (+4%) |
-| 7282 JP | 2027-02-02 | 41 | 21.29 | -1.9%, +15.1%, +14.5%, -1.2% | 1240.00 (+15%) |
+| 4568 JP | 2027-01-29 | 37 | 39.79 | +10.5%, -11.0%, +5.5%, -0.5% | 3996.00 (+33%) |
 | LLY US | 2027-02-03 | 42 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | 1531.43 (+16%) |
-| 6448 JP | 2027-02-05 | 44 | 75.40 | +7.5%, +11.8%, +11.6%, -4.8% | 4700.00 (+2%) |
-| 2914 JP | 2027-02-10 | 49 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6853.67 (+15%) |
-| 9435 JP | 2027-02-12 | 51 | 591.05 | +6.2%, -3.2%, +1.8%, -5.1% | 45760.00 (+7%) |
+| 7269 JP | 2027-02-04 | 43 | 52.18 | -4.8%, +3.9%, +2.0%, +5.8% | 2591.18 (+18%) |
+| AMZN US | 2027-02-04 | 43 | 2.39 | -5.6%, +19.8%, +2.1%, -9.7% | 327.20 (+20%) |
+| 1925 JP | 2027-02-09 | 48 | 46.67 | +4.7%, +1.6%, -5.1%, -5.0% | 2590.00 (+10%) |
+| 2914 JP | 2027-02-10 | 49 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6853.67 (+14%) |
 | DVN US | 2027-02-16 | 55 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+36%) |
 | WMT US | 2027-02-18 | 57 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.80 (+11%) |
-| ABB IN | 2027-02-18 | 57 | 16.29 | -0.4%, +4.2%, -11.1%, +1.8% | 7314.39 (-3%) |
 | MELI UW | 2027-02-25 | 64 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2129.68 (+41%) |
 | MP US | 2027-02-25 | 64 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+54%) |
 | COST US | 2027-03-04 | 71 | 4.86 | -3.0%, +2.0%, -4.7%, -0.9% | 1117.44 (+7%) |
-| TBBB US | 2027-03-10 | 77 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.40 (+10%) |
-| 1919 HK | 2027-03-18 | 85 | n/d | n/d | 17.14 (-4%) |
-| 300 HK | 2027-04-01 | 99 | 0.79 | +2.8%, +2.8% | 118.98 (+15%) |
-| 028050 KS | n/d | - | n/d | -1.3%, -2.2%, -9.5%, -0.8% | 79761.91 (+12%) |
-| 181710 KS | n/d | - | n/d | -3.0%, +3.7%, -1.6%, -1.4% | 91750.00 (+30%) |
-| 2027 TT | n/d | - | n/d | -8.3%, +1.6%, -1.0%, +2.3% | 56.75 (+20%) |
-| 138040 KS | n/d | - | n/d | +2.0%, -1.2%, -3.5%, -0.3% | 141833.33 (+7%) |
+| TBBB US | 2027-03-10 | 77 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.34 (+10%) |
+| 1919 HK | 2027-03-18 | 85 | n/d | n/d | 17.14 (-6%) |
+| 1288 HK | 2027-03-30 | 97 | 0.34 | -1.5%, +1.7%, -1.5%, +3.5% | 7.16 (+5%) |
+| 281820 KS | n/d | - | n/d | n/d | 128500.00 (+14%) |
+| SRTG IJ | n/d | - | n/d | n/d | 2850.00 (+60%) |
+| CEMPRO IN | n/d | - | n/d | +1.0%, -2.0%, +19.9%, -9.3% | 1542.80 (+9%) |
+| ACES IJ | n/d | - | n/d | +2.5%, -0.6%, +0.0%, -2.2% | 484.75 (+28%) |
 
 ## Titulares recientes
 ### DVN US
@@ -60,12 +60,12 @@
 - [+1] Bright Horizon Energy or Devon Energy: Only One Gets My Dividend Dollars for the Next 10 Years
 - [+0] Crescent Energy: 3 Key Takeaways for Long-Term Investors
 ### AAPL US
-- [+0] Apple Is on Track to Be the Best "Magnificent Seven" Stock of 2026. History Says What the Year's Leader Usually Does Next.
+- [+0] From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
 - [+0] Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?
+- [+0] Apple Is on Track to Be the Best "Magnificent Seven" Stock of 2026. History Says What the Year's Leader Usually Does Next.
 - [+0] Is Apple (AAPL) Fully Valued As AI Devices And Services Lift Sentiment?
 - [+0] 5 Most Valuable Companies in the World Right Now
 - [+0] Why Apple Remains Matt Maley’s Favorite Big Tech Stock
-- [+1] The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.
 ### TBBB US
 - [+0] Flat Market? Rule Breakers Want Stocks That Ran!
 - [+1] APi Group And 2 Other Insider Backed Growth Stocks
@@ -74,12 +74,12 @@
 - [+0] BBB Foods Same-Store Sales Jump 20.5%: Rapid Earnings Reaction
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
-- [+0] Big Tech's AI spending kept growing this year: Chart
 - [+0] 5 Most Valuable Companies in the World Right Now
 - [-1] Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits
 - [+1] The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.
 - [+0] Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait
 - [+0] Citi Reveals What Could Drive AI Stocks Higher in 2027
+- [+0] 2026 laid bare the race between the US and China for AI dominance
 ### MELI UW
 - [+0] Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022
 - [+0] Michael Burry Is Buying Lululemon, Birkenstock and Build-A-Bear Stock
@@ -102,12 +102,12 @@
 - [+0] MP Materials Soars 11% on Rare Earth Retaliation Positioning as China Says U.S. Is “Hurting Itself”
 - [+0] MP Materials' Magnet Push: Can GM Qualification Drive Profits?
 ### LLY US
+- [+1] Should Oral GLP 1 Approval Require Action From Eli Lilly (LLY) Investors?
+- [+0] From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
 - [+0] What Just Happened To Viking Stock?
 - [-1] AOR ETF: Smaller Falls, but What Did It Cost?
 - [+0] How Eli Lilly (LLY) Grew Revenue 39% as Drug Prices Fell 15%
 - [+0] Vanguard VIG or iShares DGRO? Your Mix Matters More
-- [+1] Where Could Pfizer's Next Growth Come From?
-- [+0] Hims & Hers Soars 12% in a Week as It Adds Apple Health and Novo’s Glemway. Time to Buy?
 ### V US
 - [+0] US holiday retail spending rose 5% as online sales picked up, Visa says
 - [+0] Visa (V) Advances While Market Declines: Some Information for Investors
@@ -116,26 +116,26 @@
 - [+0] Holiday spending doubled last year’s pace – here’s where Americans spent the most
 - [+1] Berkshire Hathaway Stock Leads Large Caps With Strong Interest Coverage
 ### MA US
+- [+1] Should Holiday Sales Growth Require Action From Mastercard (MA) Investors?
 - [+0] Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022
 - [+0] Why the Market Dipped But MasterCard (MA) Gained Today
 - [+1] Mastercard, Adobe Bullish on Holiday Sales Trends
 - [+0] A $122 Billion Fund Bought These 3 Stocks Last Quarter
 - [+0] AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows
-- [+1] Holiday Retail Spending Growth Hits 4-Year High, Mastercard Says
 ### WMT US
+- [+0] Why Wall Street is betting on Saucony over Nike
 - [+1] Pfizer’s Six Percent Dividend Pays Investors To Wait
 - [+0] Costco shares big expansion plans as competition heats up
 - [+0] AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows
 - [+0] Retirees Who Put $1,000 in Walmart 20 Years Ago Have Watched It Multiply. Here’s How Much
 - [+0] What Procter & Gamble Stock's AI Marketing Push Means For Shareholders
-- [+0] Walmart makes big change to take business from Amazon
 ### TSLA US
 - [+0] The 3 events that shaped Tesla in 2026
-- [+0] Tesla: 3 wild events that defined an eventful 2026
 - [-1] Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges
 - [+0] Musk: “The Limiting Factor for AI Deployment Is Fundamentally Electrical Power.” That’s Good News for Tesla Energy
 - [+0] Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.
 - [+0] Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?
+- [+0] Three 401(k) Rollover Choices That Are Hard To Undo
 ### 1919 HK
 - [+0] Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?
 - [+0] 3 Shipping Stocks Retail Investors Are Watching as Global Trade Flows Reset
@@ -150,30 +150,49 @@
 - [+0] Costco cutting prices on popular items after receiving tariff refunds
 - [+0] Costco shares big expansion plans as competition heats up
 - [+0] Costco says more Executive member benefits are coming
-### 028050 KS
-- [+1] Samsung E&A wins $3.5bn contract for Saudi Arabia fertiliser plant
-### 181710 KS
-- [+1] NHN (XKRX:181710) (Q3 2026) Earnings Call Highlights: Operating Profit Doubles as Payments and ...
-- [+1] NHN (XKRX:181710) (Q2 2026) Earnings Call Highlights: Record Revenue and Operating Profit ...
-### 300 HK
-- [+1] AB Electrolux (OM:ELUX B) Expands North America Partnership, Is It Still 22% Below Fair Value?
-### 7282 JP
-- [+0] Toyoda Gosei (TSE:7282) Stock May Trade Below Fair Value On Earnings
-- [+1] Toyoda Gosei (TSE:7282) Stock Price Trails Q2 Results Despite Profit Growth
-- [+0] Toyoda Gosei teams up with CATARC on safety standards
-- [+0] Toyoda Gosei to build new component plant in India
-- [+0] Toyoda Gosei (TSE:7282) Stock May Be Undervalued On Its Earnings Power
-### ABB IN
-- [+1] ABB India Ltd (BOM:500002) (Q3 2026) Earnings Call Highlights: Orders Surge 56% to ?4,700 Crore ...
-### 138040 KS
-- [+0] XRP News: Ripple and Meritz Securities Bring Custody and Tokenization to Korea’s Capital Markets
-- [+0] Webull Corporation Class A Ordinary Shares Q4 2025 Earnings Call Summary
-### 6448 JP
-- [+0] 3 Undervalued Stocks Trading Up To 36% Below Cash Flow Value
-- [+0] Brother Industries (TSE:6448) Stock Could Be 34% Undervalued On Cash Flow
-### 1878 JP
-- [+0] Daito Trust ConstructionLtd (TSE:1878) Could Be 26% Undervalued On Raised Earnings Guidance
-### 9435 JP
-- [+0] Hikari Tsushin (TSE:9435) Stock Trades At A Premium To Its Cash Flow
-- [+0] Leopalace21 (TSE:8848) Stock Still Looks Cheap As Its 360% Run Continues
-- [+0] Is Hikari Tsushin (TSE:9435) Priced Too Richly For Its Cash Flow?
+### 281820 KS
+- [+1] Exploring 3 Undiscovered Gems with Strong Potential
+### 4568 JP
+- [+1] Can AstraZeneca Sustain Its Strong Oncology Growth in 2027?
+- [+0] Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appointment
+- [+0] Will Cancer Drug Delivery Partnership Change Daiichi Sankyo Stock Narrative
+- [+0] AstraZeneca holds guidance as cancer drugs outrun the Farxiga generics hit
+- [+1] Daiichi Sankyo’s first-half profit rises on cancer drug growth; shares up
+- [+0] Anthropic IPO Filing, Steady Crude Prices Energize Asian Stock Markets
+### CEMPRO IN
+- [+1] The Bet Behind Cemindia Projects' Rally
+- [+0] Missed Out On Cemindia Projects' Run? Here's What Holders Saw
+- [+1] Cemindia Projects Ltd (BOM:509496) (Q2 2027) Earnings Call Highlights: Record Order Book and ...
+- [+0] What Cemindia Projects Holders Bought Into
+- [+1] Cemindia Projects Ltd (BOM:509496) Q1 2027 Earnings Call Highlights: Strong Order Book and ...
+- [+1] Cemindia Projects Ltd (BOM:509496) Q4 2026 Earnings Call Highlights: Record Revenue and ...
+### 7269 JP
+- [+1] European Markets Open Mixed, FTSE 100 Continues Record Run
+- [+0] Suzuki, Eliiy Power to open battery plant in Kosai City, Japan
+- [+0] Suzuki reports 19% revenue rise in H1 FY27
+- [+0] Suzuki Motor (TSE:7269) Stock May Be Near Fair Value On Cash Flow
+- [+0] Suzuki cuts full-year profit forecast on rising costs; shares fall
+- [+0] As AI reshapes the consumer journey, L’Oréal is rethinking its marketing engine
+### 6814 JP
+- [+0] Does Furuno Electric (TSE:6814) Justify Its Price On Cash Flow?
+- [+0] Is Furuno Electric (TSE:6814) Reasonable Or Stretched On Cash Flow?
+- [+0] Does Furuno’s Upgraded Guidance And Higher Dividends Change The Bull Case For Furuno Electric (TSE:6814)?
+- [+0] Furuno Electric (TSE:6814) Jumped, What Is Driving Attention Now?
+### AMZN US
+- [+0] Majority of investors see an AI capex cliff by 2028, Barclays survey shows
+- [+0] Major US grid provider warns of power outages to come: What to know
+- [+0] 5 Stocks I'm Most Excited to Own in 2027
+- [+0] From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas
+- [+0] SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket
+- [+0] Apple Is on Track to Be the Best "Magnificent Seven" Stock of 2026. History Says What the Year's Leader Usually Does Next.
+### 1288 HK
+- [+0] Should Value Investors Buy Agri Bank China (ACGBY) Stock?
+- [+0] Are Finance Stocks Lagging  Agri Bank China (ACGBY) This Year?
+- [+0] 3 Asian Bank Stocks Retail Investors Are Watching After The Fed Rate Signal
+- [+0] Agricultural Bank Of China (SEHK:1288) Stock Still Looks Like A Bargain
+- [+0] Is Agri Bank China (ACGBY) Stock Outpacing Its Finance Peers This Year?
+- [+0] Are Investors Undervaluing Agri Bank China (ACGBY) Right Now?
+### 1925 JP
+- [+0] Can Daiwa House Industry (TSE:1925) Trade At A Discount On Earnings?
+- [+1] Daiwa House Industry Co Ltd's Dividend Analysis
+- [+0] Daiwa House Industry (TSE:1925) Could Be 26% Above Fair Value As Valuation Signals Clash

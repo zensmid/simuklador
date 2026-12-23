@@ -1,53 +1,53 @@
-# Scan 2026-12-23 01:20 UTC
-Universo: 2842 | con datos y liquidez: 940 | análisis completo: 40
+# Scan 2026-12-23 03:41 UTC
+Universo: 2842 | con datos y liquidez: 939 | análisis completo: 40
 
 | # | Ticker | Rec | Score | Téc | Fund | Noticias | 3M | 1A |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 028050 KS | COMPRA FUERTE | +0.84 | +0.80 | +0.80 | +1.00 | +37% | +198% |
-| 2 | 181710 KS | COMPRA FUERTE | +0.77 | +0.80 | +0.60 | +1.00 | +26% | +142% |
-| 3 | 300 HK | COMPRA FUERTE | +0.68 | +0.80 | +0.33 | +1.00 | +8% | +24% |
-| 4 | 2027 TT | COMPRA FUERTE | +0.65 | +0.80 | +0.83 | +0.00 | +1% | +33% |
-| 5 | 7282 JP | COMPRA FUERTE | +0.63 | +0.80 | +0.67 | +0.20 | +4% | +53% |
-| 6 | ABB IN | COMPRA FUERTE | +0.63 | +0.80 | +0.20 | +1.00 | +6% | +46% |
-| 7 | 138040 KS | COMPRA FUERTE | +0.62 | +0.80 | +0.75 | +0.00 | +2% | +22% |
-| 8 | 6448 JP | COMPRA FUERTE | +0.59 | +0.80 | +0.67 | +0.00 | +1% | +52% |
-| 9 | 1878 JP | COMPRA FUERTE | +0.59 | +0.80 | +0.67 | +0.00 | +4% | +25% |
-| 10 | 9435 JP | COMPRA FUERTE | +0.59 | +0.80 | +0.67 | +0.00 | +10% | +5% |
-| 11 | 6465 JP | COMPRA FUERTE | +0.58 | +0.80 | +0.33 | +0.50 | +1% | +9% |
-| 12 | 6861 JP | COMPRA FUERTE | +0.57 | +0.80 | +0.60 | +0.00 | +1% | +43% |
-| 13 | 281820 KS | COMPRA FUERTE | +0.56 | +0.80 | +0.00 | +1.00 | +48% | +211% |
-| 14 | 064400 KS | COMPRA FUERTE | +0.56 | +0.80 | +0.40 | +0.30 | +41% | +54% |
-| 15 | BHEL IN | COMPRA FUERTE | +0.56 | +0.80 | +0.33 | +0.40 | +5% | +64% |
-| 16 | 9042 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.33 | +0.33 | +11% | +35% |
-| 17 | 2801 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.33 | +0.33 | +8% | +31% |
-| 18 | 5101 JP | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +9% | +24% |
-| 19 | 2412 TT | COMPRA FUERTE | +0.52 | +0.80 | +0.33 | +0.20 | +19% | +38% |
-| 20 | 9513 JP | COMPRA | +0.48 | +0.80 | +0.33 | +0.00 | +1% | +42% |
-| 21 | 6701 JP | COMPRA | +0.46 | +0.80 | +0.17 | +0.20 | +17% | +3% |
-| 22 | 9697 JP | COMPRA | +0.44 | +0.80 | +0.00 | +0.40 | +5% | +27% |
-| 23 | 6501 JP | COMPRA | +0.44 | +0.80 | +0.17 | +0.10 | +7% | +20% |
-| 24 | 006120 KS | COMPRA | +0.43 | +0.80 | +0.20 | +0.00 | +34% | +31% |
-| 25 | 3197 JP | COMPRA | +0.43 | +0.80 | +0.00 | +0.33 | +15% | +9% |
+| 1 | 281820 KS | COMPRA FUERTE | +0.91 | +0.80 | +1.00 | +1.00 | +47% | +208% |
+| 2 | SRTG IJ | COMPRA FUERTE | +0.71 | +0.80 | +1.00 | +0.00 | +1% | +19% |
+| 3 | 4568 JP | COMPRA FUERTE | +0.69 | +0.80 | +0.83 | +0.20 | +5% | -10% |
+| 4 | CEMPRO IN | COMPRA FUERTE | +0.68 | +0.80 | +0.50 | +0.71 | +12% | +70% |
+| 5 | 7269 JP | COMPRA FUERTE | +0.65 | +0.80 | +0.67 | +0.30 | +8% | -3% |
+| 6 | 6814 JP | COMPRA FUERTE | +0.65 | +0.80 | +0.83 | +0.00 | +18% | +11% |
+| 7 | AMZN US | COMPRA FUERTE | +0.65 | +0.80 | +0.83 | +0.00 | +6% | +19% |
+| 8 | 1288 HK | COMPRA FUERTE | +0.64 | +0.80 | +0.80 | +0.00 | +8% | +31% |
+| 9 | 1925 JP | COMPRA FUERTE | +0.60 | +0.80 | +0.50 | +0.33 | +4% | -5% |
+| 10 | ACES IJ | COMPRA FUERTE | +0.59 | +0.80 | +0.67 | +0.00 | +11% | -1% |
+| 11 | 9435 JP | COMPRA FUERTE | +0.59 | +0.80 | +0.67 | +0.00 | +10% | +5% |
+| 12 | 030190 KS | COMPRA FUERTE | +0.57 | +0.80 | +0.60 | +0.00 | +17% | +4% |
+| 13 | 6861 JP | COMPRA FUERTE | +0.57 | +0.80 | +0.60 | +0.00 | +1% | +42% |
+| 14 | 064400 KS | COMPRA FUERTE | +0.56 | +0.80 | +0.40 | +0.30 | +42% | +55% |
+| 15 | LT IN | COMPRA FUERTE | +0.56 | +0.80 | +0.33 | +0.40 | +9% | +5% |
+| 16 | BHEL IN | COMPRA FUERTE | +0.56 | +0.80 | +0.33 | +0.40 | +3% | +59% |
+| 17 | 6902 JP | COMPRA FUERTE | +0.56 | +0.80 | +0.50 | +0.10 | +7% | +4% |
+| 18 | 1398 HK | COMPRA FUERTE | +0.54 | +0.80 | +0.40 | +0.20 | +8% | +38% |
+| 19 | ILC CI | COMPRA FUERTE | +0.54 | +0.80 | +0.50 | +0.00 | +6% | +69% |
+| 20 | 8060 JP | COMPRA FUERTE | +0.53 | +0.80 | +0.33 | +0.25 | +18% | +31% |
+| 21 | GARAN TI | COMPRA FUERTE | +0.52 | +0.80 | +0.00 | +0.80 | +5% | +2% |
+| 22 | 939 HK | COMPRA FUERTE | +0.52 | +0.80 | +0.40 | +0.10 | +10% | +45% |
+| 23 | COFORGE IN | COMPRA | +0.49 | +0.80 | +0.17 | +0.33 | +27% | +24% |
+| 24 | 1658 HK | COMPRA | +0.48 | +0.80 | +0.20 | +0.25 | +3% | +11% |
+| 25 | 2379 TT | COMPRA | +0.48 | +0.80 | +0.33 | +0.00 | +14% | +63% |
 
 ## Rebalanceo sugerido
 ```
 ÓRDENES (monto en USD):
   RECORTAR DVN US      $      11,904   20.7% -> 19.5%
-  COMPRAR  300 HK      $     100,000   COMPRA FUERTE, score +0.68
-  COMPRAR  2027 TT     $     100,000   COMPRA FUERTE, score +0.65
-  COMPRAR  281820 KS   $      44,940   COMPRA FUERTE, score +0.91
-  COMPRAR  028050 KS   $      65,456   COMPRA FUERTE, score +0.84
-  COMPRAR  181710 KS   $      48,346   COMPRA FUERTE, score +0.77
+  COMPRAR  281820 KS   $      36,581   COMPRA FUERTE, score +0.91
+  COMPRAR  SRTG IJ     $      75,808   COMPRA FUERTE, score +0.71
+  COMPRAR  4568 JP     $      84,216   COMPRA FUERTE, score +0.69
+  COMPRAR  CEMPRO IN   $      65,194   COMPRA FUERTE, score +0.68
+  COMPRAR  7269 JP     $      96,943   COMPRA FUERTE, score +0.65
 
 CARTERA RESULTANTE:
   DVN US      $     195,000   19.5%
   AAPL US     $     101,664   10.2%
-  300 HK      $     100,000   10.0%
-  2027 TT     $     100,000   10.0%
-  028050 KS   $      65,456    6.5%
-  181710 KS   $      48,346    4.8%
-  281820 KS   $      44,940    4.5%
+  7269 JP     $      96,943    9.7%
+  4568 JP     $      84,216    8.4%
+  SRTG IJ     $      75,808    7.6%
+  CEMPRO IN   $      65,194    6.5%
   TBBB US     $      39,426    3.9%
+  281820 KS   $      36,581    3.7%
   MSFT US     $      29,352    2.9%
   MELI UW     $      28,013    2.8%
   2914 JP     $      24,990    2.5%
