@@ -1,71 +1,71 @@
-# Contexto 2026-12-30 03:46 UTC
+# Contexto 2026-12-30 23:14 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
 |---|---|---|---|
-| S&P 500 | 7,393.40 | -0.34% | +1.3% |
-| Nasdaq | 24,936.33 | -0.61% | +3.3% |
-| VIX | 15.55 | +0.78% | -34.7% |
-| 10Y UST | 5.06 | +0.56% | +2.6% |
-| Dólar (DXY) | 106.81 | +0.39% | +2.7% |
-| Petróleo WTI | 78.31 | -1.98% | -5.7% |
-| Oro | 3,561.90 | -1.14% | -2.1% |
-| Cobre | 5.45 | +1.03% | -1.2% |
-| Bitcoin | 48,027.41 | -1.91% | +1.5% |
-| USD/JPY | 162.77 | +0.11% | +2.0% |
-| USD/KRW | 1,335.64 | -0.11% | +0.3% |
-| USD/INR | 93.62 | +0.13% | +0.7% |
-| Nikkei | 60,951.45 | +0.32% | +1.0% |
-| Kospi | 5,162.07 | -1.46% | -1.1% |
-| Hang Seng | 22,734.99 | +1.06% | -0.7% |
-| Nifty | 25,402.70 | +0.51% | -2.9% |
-| Taiwan | 38,760.74 | -0.04% | -5.7% |
-| Jakarta | 5,136.15 | +0.30% | -3.8% |
-| MSCI EM (EEM) | 56.73 | -0.07% | -1.0% |
+| S&P 500 | 7,331.44 | -0.84% | -0.2% |
+| Nasdaq | 24,729.82 | -0.83% | +1.0% |
+| VIX | 16.82 | +8.17% | -23.4% |
+| 10Y UST | 5.06 | -0.16% | +2.7% |
+| Dólar (DXY) | 106.98 | +0.16% | +2.5% |
+| Petróleo WTI | 77.42 | -1.91% | -6.0% |
+| Oro | 3,534.50 | -0.83% | -3.6% |
+| Cobre | 5.51 | +2.44% | +0.9% |
+| Bitcoin | 49,758.44 | +3.59% | -1.3% |
+| USD/JPY | 162.39 | -0.12% | +1.8% |
+| USD/KRW | 1,334.46 | -0.20% | +0.2% |
+| USD/INR | 93.68 | +0.19% | +0.7% |
+| Nikkei | 60,755.81 | +1.35% | +1.1% |
+| Kospi | 5,238.44 | +1.93% | +6.6% |
+| Hang Seng | 22,496.09 | +0.50% | -0.9% |
+| Nifty | 25,274.85 | -0.46% | -1.3% |
+| Taiwan | 38,774.44 | +2.39% | -1.4% |
+| Jakarta | 5,120.60 | -1.03% | -2.3% |
+| MSCI EM (EEM) | 56.37 | -0.63% | -4.3% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| 3697 JP | 2027-01-14 | 15 | 11.46 | +17.6%, -6.4%, -9.3%, +11.1% | n/d |
-| V US | 2027-01-26 | 27 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | n/d |
-| EQT SS | 2027-01-26 | 27 | n/d | n/d | n/d |
-| MSFT US | 2027-01-27 | 28 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | n/d |
-| TSLA US | 2027-01-27 | 28 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | n/d |
-| AAPL US | 2027-01-28 | 29 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | n/d |
-| MA US | 2027-01-28 | 29 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | n/d |
-| 5423 JP | 2027-01-29 | 30 | n/d | n/d | n/d |
-| LLY US | 2027-02-03 | 35 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | n/d |
-| 7701 JP | 2027-02-04 | 36 | 44.99 | +2.6%, -0.8%, -8.3%, -1.6% | n/d |
-| 8425 JP | 2027-02-04 | 36 | n/d | n/d | n/d |
-| 6758 JP | 2027-02-04 | 36 | 59.92 | +5.3%, -5.8%, +7.7%, +4.8% | n/d |
-| COP US | 2027-02-04 | 36 | 3.54 | -0.5%, +2.2%, -3.9%, +0.0% | n/d |
-| 2914 JP | 2027-02-10 | 42 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | n/d |
-| 8130 JP | 2027-02-10 | 42 | n/d | n/d | n/d |
-| DVN US | 2027-02-16 | 48 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | n/d |
-| WMT US | 2027-02-18 | 50 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | n/d |
-| MELI UW | 2027-02-25 | 57 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | n/d |
-| MP US | 2027-02-25 | 57 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | n/d |
-| COST US | 2027-03-04 | 64 | 4.85 | -3.0%, +2.0%, -4.7%, -0.9% | n/d |
-| TBBB US | 2027-03-10 | 70 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | n/d |
-| 1919 HK | 2027-03-18 | 78 | n/d | n/d | n/d |
-| 1816 HK | 2027-03-24 | 84 | n/d | n/d | n/d |
-| HONASA IN | n/d | - | n/d | +0.5%, +7.6%, +7.7%, +3.3% | n/d |
+| V US | 2027-01-26 | 26 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 462.66 (+4%) |
+| MSFT US | 2027-01-27 | 27 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 635.32 (+37%) |
+| TSLA US | 2027-01-27 | 27 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 407.37 (+5%) |
+| 9697 JP | 2027-01-27 | 27 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4915.62 (+4%) |
+| AAPL US | 2027-01-28 | 28 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+3%) |
+| MA US | 2027-01-28 | 28 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 734.78 (+9%) |
+| 4568 JP | 2027-01-29 | 29 | 39.79 | +10.5%, -11.0%, +5.5%, -0.5% | 3995.71 (+30%) |
+| LLY US | 2027-02-03 | 34 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | 1531.43 (+14%) |
+| AMZN US | 2027-02-04 | 35 | 2.39 | -5.6%, +19.8%, +2.1%, -9.7% | 327.20 (+20%) |
+| 8801 JP | 2027-02-05 | 36 | 20.51 | -9.4%, -1.6%, +1.9%, +7.4% | 2045.45 (+23%) |
+| 1802 JP | 2027-02-09 | 40 | 45.84 | +8.2%, -4.6%, -9.1%, +9.2% | 3812.50 (+5%) |
+| 2914 JP | 2027-02-10 | 41 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6862.00 (+11%) |
+| 8795 JP | 2027-02-12 | 43 | 90.55 | +0.7%, -2.3%, -0.0%, -5.5% | 5411.11 (+11%) |
+| 5105 JP | 2027-02-12 | 43 | 142.79 | -3.5%, -10.0%, -3.6%, -3.8% | 4299.09 (+4%) |
+| DVN US | 2027-02-16 | 47 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+32%) |
+| WMT US | 2027-02-18 | 49 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.52 (+11%) |
+| MELI UW | 2027-02-25 | 56 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2120.07 (+45%) |
+| MP US | 2027-02-25 | 56 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+50%) |
+| COST US | 2027-03-04 | 63 | 4.85 | -3.0%, +2.0%, -4.7%, -0.9% | 1119.47 (+6%) |
+| TBBB US | 2027-03-10 | 69 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.19 (+13%) |
+| 1919 HK | 2027-03-18 | 77 | n/d | n/d | 17.26 (-11%) |
+| 857 HK | 2027-03-25 | 84 | 0.24 | +1.8%, +0.1%, +3.1%, -2.0% | 12.03 (+20%) |
+| 300 HK | 2027-04-01 | 91 | 0.79 | +2.8%, +2.8% | 119.81 (+14%) |
+| ACES IJ | n/d | - | n/d | +2.5%, -0.6%, +0.0%, -2.2% | 484.75 (+29%) |
 
 ## Titulares recientes
 ### DVN US
+- [+0] Occidental Cut $10.4B in Debt. What Comes Next?
+- [+0] Devon Energy Corporation (DVN) Is a Trending Stock: Facts to Know Before Betting on It
 - [+0] How Many Shares of Murphy Oil, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?
 - [+0] Sector Update: Energy Stocks Rise Tuesday Afternoon
 - [+0] Sector Update: Energy Stocks Gain Pre-Bell Tuesday
 - [+1] Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?
-- [+0] How Many Shares of Crescent Energy, Murphy Oil or Devon Energy Pay $1,000 a Month in Dividends?
-- [-1] Occidental Petroleum Stock And 2 US Energy Producers Tied To Supply Shock Risk
 ### AAPL US
-- [+1] HPQ Owners Should Watch Profit Per Share, Not P/E
-- [+0] Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today
-- [+0] Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia
-- [+0] Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027
-- [+0] Mizuho Sends a Wake-Up Call to Nvidia Stock Investors
-- [+1] Why Yorkville Ives Is Still Bullish on Apple Stock for 2027
+- [-1] Does the AI risk feel 'more existential' for the first time?
+- [-1] Apple's memory costs are surging — why that's a warning for Micron and Samsung
+- [-1] Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water
+- [+1] Your Apple iPhone upgrade may soon get more expensive
+- [+0] Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?
+- [+0] Netflix Stock Fell A Third, Its Business Did Not
 ### TBBB US
 - [+0] Flat Market? Rule Breakers Want Stocks That Ran!
 - [+1] APi Group And 2 Other Insider Backed Growth Stocks
@@ -74,134 +74,131 @@
 - [+0] BBB Foods Same-Store Sales Jump 20.5%: Rapid Earnings Reaction
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
-- [+0] Can Oracle survive its massive AI bet?
-- [-1] AI isn't triggering mass layoffs. It's quietly freezing out new grads.
-- [+0] After 167%, Palo Alto Networks' Upside Starts Small
-- [+0] Google's Gemini breach: Can AI labs protect their most valuable asset?
-- [+0] Why IonQ's Sold-Out Year Doesn't Settle The Stock
-- [+0] Oracle Stock Halved, Yet Buying Now May Be Early
+- [+0] Microsoft's AI chief makes 15 bold predictions for 2027
+- [+0] Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Holds the Weaker Stake
+- [+0] Applied Digital Is the Real Winner in CoreWeave’s Takeover Talk. Here’s the $11 Billion Reason
+- [+0] Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025
+- [+0] Microsoft’s AI Monetization Push Is Gaining Momentum. Hedge Funds Are Taking Notice
+- [+0] Nvidia’s AI Chip Dominance Faces a 2027 Inference Test
 ### MELI UW
+- [+0] Here's Why MercadoLibre (MELI) Fell More Than Broader Market
+- [+0] MercadoLibre Is Down 36% From Its January High. What Will It Take to Get Back to $2,300?
+- [+1] eBay Owners Should Watch Profit, Not Sales
+- [+0] Stanley Druckenmiller and Dozens of Other Big Funds Bought Internet Stocks. Nebius Is Down 61% Since. Time to Buy?
 - [+0] MercadoLibre Stock Is 42% Off Its High, and an Insider Is Buying
 - [+0] Can MELI's Credit Card Cohorts Unlock Stronger Lending Returns?
-- [+1] Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?
-- [+0] MercadoLibre (MELI) Stock Still Looks Below Fair Value As Shares Fell 24%
-- [+0] MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April
-- [+0] Is Now the Time to Buy MercadoLibre Stock?
 ### 2914 JP
+- [+1] Better Dividend Stock for Retirees: Altria vs. Home Depot
 - [+0] Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid
 - [+0] After 11 Deals Like Altria's, 9 Buyers Trailed
 - [+0] Missed Imperial Brands (LSE:IMB)'s Run? What Holders Had To Believe
 - [+0] A 72-Year-Old With $750,000 in Altria, National Health Investors and Clearway Energy Collects $3,592 a Month in Dividends. How Safe Is Each Check?
 - [+1] Altria or Starbucks: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine
-- [+1] Altria or Crescent Energy: The One Dividend Stock I’d Hold for the Next 20 Years
 ### MP US
+- [+0] Is MP Materials the Best Way to Play America's Rare-Earth Push in 2027?
+- [+1] Up Nearly 15% in the Past Month, Here’s How You Should Play the Renewed MP Materials Stock Rally
+- [+0] MP Materials Stock Is Up $8 On China's Threat. What Would A Rare Earth Ban Really Pay?
+- [+0] China Trade Fears Lit a Fire Under USA Rare Earth. Time to Buy, Sell or Hold?
+- [-1] USAR, MP, CRML, UUUU Head For 2026 Losses — Thailand Seeks Myanmar Mine Suspensions As China Weighs Export Curbs
 - [+0] Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year
-- [+0] USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?
-- [+0] Critical Metals Plummeted 50% in 2026: Multiple Analysts Expect It To Double, With One Predicting It Triples in Price
-- [+0] USA Rare Earth Is Up 33% in a Week. Would a Chinese Export Ban Really Be That Good for It?
-- [+0] What Could Send MP Materials Stock Higher?
-- [+0] MP Materials Shares Slid Even Though Sales Rose
 ### LLY US
-- [-1] Pharma’s “Major Patent Cliff” Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping
-- [+0] What Are Eli Lilly Stock Holders Overlooking?
-- [+0] Why AI Could Make Picking Individual Stocks Obsolete
-- [+0] Great News for Eli Lilly Investors Heading Into 2027
-- [+0] Only 1 In 4 Adults Exercises Enough. Could AI Make Our Minds Lazy Too?
-- [+0] Eli Lilly Is Probably “the Most Important Non-AI Stock.” Only About 10% of Eligible Americans Get Obesity Care, CEO Says
+- [+0] Amgen vs. Eli Lilly: Which Pharmaceutical Stock Is a Better Buy for 2027?
+- [-1] Forget Novo Nordisk. This Weight Loss Stock Is the Smarter Buy Heading Into 2027.
+- [+0] Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027
+- [+1] Grab Holdings (GRAB): Significant Insider Buys and $900M Capital Return Plan Support Bullish Thesis
+- [+0] Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation
+- [+1] Matador Resources (MTDR) Upgraded Full-Year Production and CapEx Guidance Following Record Quarter
 ### V US
-- [+1] Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026
-- [+0] All 30 Dow Jones Stocks Ranked: Buy, Sell or Hold?
-- [+0] Own Visa? Mastercard Leans Less On US Shoppers
-- [+0] GTA VI Hype vs. Real Cash Flow: Own Take-Two Interactive or Hide in Visa’s Tollbooth?
-- [+0] The Zacks Analyst Blog Highlights Apple, Visa, Cisco Systems, XMax and Perma-Pipe International
-- [+0] Halan taps Modupay to roll out Visa prepaid cards in Egypt
+- [+0] Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.
+- [+0] General Electric (GE) Is Back In Focus, But What Is Driving The Attention?
+- [+1] Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says
+- [+0] Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?
+- [+1] 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
+- [+1] Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return
 ### MA US
-- [+1] Polygon Tops $1 Trillion in Stablecoin Transfers in Record 2026
-- [+0] Own Visa? Mastercard Leans Less On US Shoppers
-- [+0] SoFi Technologies vs. Upstart: Which FinTech Stock Is a Better Buy for 2027?
-- [+0] Half Of $2 Million In Mastercard Is Too Much
-- [+1] Visa Just Hit a Record High After a 24.5% Run Since September: Take Profits, or Buy More?
-- [+0] Should You Bet Against Anthropic Stock At $157?
+- [+0] What Is Putting Mastercard (MA) Back In The Spotlight?
+- [+0] Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.
+- [+0] Mastercard (MA) Is Betting on AI-Powered Payments. Hedge Funds Are Taking Notice
+- [+0] Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?
+- [+1] Mastercard (MA) Sets a $1 Quarterly Dividend for February 2027, Up From 87 Cents
+- [+0] Lennar (LEN) Spent Nearly Twice as Much on Buybacks as on Dividends in Fiscal 2026
 ### WMT US
-- [+0] Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’
-- [+0] Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company
-- [+0] Beloved children's retailer shuts some of its California stores
-- [+0] Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast
-- [-1] Oracle Will Be Hit By Tax Loss Selling
-- [+1] Costco Stock Is About to Beat Walmart for the First Time Since 2023
+- [+0] New Year’s Day 2027: What’s open & what’s closed?
+- [+0] Why Walmart (WMT) Dipped More Than Broader Market Today
+- [+0] Is Walmart Stock Really That Expensive?
+- [+1] Target Pays Nearly 4 Times Walmart’s Dividend Yield but Walmart Is Growing Its Payout Faster
+- [-1] Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water
+- [+0] Constellation Energy's Best Case Is Power It Already Makes
 ### TSLA US
-- [+0] Some of the wildest stuff tech CEOs said in 2026
-- [+0] US dramatically expands Tesla door handle investigation to include all 5 models
-- [+0] Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi
-- [+0] Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO
-- [+0] Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip
-- [+0] Elon Musk Says Manually Driving a Gas Car Will Be ‘Like Riding a Horse While Using a Flip Phone’ as Autonomous EVs Take Over Nearly 100% of Miles
+- [-1] Tesla is headed for its biggest annual stock decline since 2022
+- [+0] Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow
+- [+0] Elon Musk just revealed what makes Tesla and SpaceX different from other companies
+- [+1] Tesla is on the cusp of record annual sales after 2 years of declines
+- [+0] Stocks drop as AI uncertainty mounts
+- [+0] Santa Claus Rally at Risk After Stocks' Latest Slide: Stock Market Today
 ### 1919 HK
+- [+1] 3 Shipping Stocks With Direct Exposure To Container Volume Growth
 - [+0] Is International Seaways (INSW) Outperforming Other Transportation Stocks This Year?
 - [+0] 3 Shipping Stocks Retail Investors Are Watching as Global Trade Flows Reset
 - [+0] 3 Shipping Stocks to Watch as Tariffs Reshape Global Trade
 - [+0] Is China Cosco (CICOY) Stock Outpacing Its Transportation Peers This Year?
 - [+0] COSCO SHIPPING Holdings (SEHK:1919) Stock Looks Undervalued On Cash Flow Estimates
-- [+0] How a Looming Port Worker Strike Could Grinch the Holidays
 ### COST US
-- [+0] Elizabeth Warren Slams Amazon, Other Retailers for Keeping Billions in Tariff Refunds: ‘Big Corporations Are Scamming You’
-- [+0] Costco's best perk is costing some members money
-- [+0] Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company
-- [+1] Costco Stock Is About to Beat Walmart for the First Time Since 2023
-- [+0] Costco Stock Is Facing a Crucial Year Ahead. Here’s Where It Could Be by the End of 2027
-- [+0] Investors Heavily Search Costco Wholesale Corporation (COST): Here is What You Need to Know
-### 1816 HK
-- [+0] CGN Power (SEHK:1816) Stock Could Be Trading Below Fair Value
-- [+1] CGN Power (SEHK:1816) Stock Can Q3 Earnings Sustain Profit Momentum
-- [+1] CGN Power (SEHK:1816) Could Be 12% Below Fair Value After 3.8% Output Growth
-### 5423 JP
-- [+0] Tokyo Steel Manufacturing (TSE:5423) Stock Looks Near Fair Value On Cash Flow
-- [+1] Tokyo Steel Manufacturing (TSE:5423) Q2 Results Reveal Profit Fade Behind Revenue Growth
-- [+1] What Tokyo Steel Manufacturing Stock Profit Guidance Raise Means For Shareholders
-### 8130 JP
-- [+0] Sangetsu (TSE:8130) Stock May Trade At A Discount To Fair Value
-- [+1] Is Sangetsu (TSE:8130) Still Below Fair Value Following Its Strong First Quarter?
-### 3697 JP
-- [+1] SHIFT And 2 Other Japanese Growth Stocks To Watch
-- [+0] SHIFT Heads These 3 Japanese Founder Led Stocks To Watch
-- [+0] SHIFT And 2 Other Japanese Founder Led Stocks To Watch
-- [+1] 3 Japanese Founder Led Stocks With At Least 23% Earnings Growth
-- [+0] SHIFT And 2 More Japanese Founder Led Stocks To Watch
-- [+1] Japanese cybersecurity stocks rally as PHP flaw spurs demand
-### HONASA IN
-- [+0] 3 Indian Founder Led Stocks With P E Under 88
-- [+0] What Investors Overlooked Before Honasa Consumer's 86% Run
-- [+1] Honasa Consumer Ltd (NSE:HONASA) (Q2 2027) Earnings Call Highlights: Record 36% Sales Growth ...
-- [+0] What Honasa Consumer Doubters Missed
-- [+0] Honasa Consumer Ltd (NSE:HONASA) (Q1 FY2027) Earnings Call Highlights: Robust 32% Revenue ...
-- [+1] Honasa Consumer Ltd (NSE:HONASA) Full Year 2026 Earnings Call Highlights: Strong Revenue Growth ...
-### 7701 JP
-- [+1] What Shimadzu (TSE:7701)'s Higher Dividend Means For Shareholders
-- [+0] Is Shimadzu (TSE:7701) Fully Priced Based On Its Cash Flow?
-- [+0] Evaluating Shimadzu (TSE:7701) Valuation As DCF And P/E Send Mixed Signals
-### EQT SS
-- [+1] EQT And 2 Top Growth Stocks To Watch
-- [+0] Correction: Market Chatter: TPG Said to Target IPO for Asia OneHealthcare Malaysia Assets
-- [+0] EQT (OM:EQT) Stock Still Looks Undervalued On A 38% Five Year Fall
-- [+1] Can EQT (OM:EQT) Still Be Undervalued Or Is Growth Priced In?
-- [+0] Sector Update: Healthcare Stocks Gain Late Afternoon
-- [+1] Qiagen shares surge on report of advanced EQT takeover talks
-### 8425 JP
-- [+0] Mizuho Leasing (TSE:8425) Stock Could Be A Bargain After Its 173% Run
-- [+0] Mizuho Leasing (TSE:8425) Stock Still Looks Like A Bargain
-- [+1] RBI gives conditional approval for Mizuho’s Avendus Capital purchase
-- [+0] Mizuho Leasing Company (TSE:8425) Following Recent Weakness Looks Cheap On Earnings And Cash Flow
-### 6758 JP
-- [+1] Sony Raises FY2026 Outlook: What is Driving Its Growth Momentum?
-- [+1] AMC's Record Christmas Reveals a Bigger Turnaround Story
-- [+0] Disney's Avengers Hits $1.54 Billion in Just 12 Days
-- [+0] Kevin O’Leary Says California ‘Needs Better Management’ After ‘Shark Tank’ Left for Atlanta Because Jobs Go Where Conditions Are Right
-- [+0] Toyota Stock And Other Japanese Exporters Facing The Bank Of Japan Rate Shift
-- [+0] Zacks Industry Outlook Highlights Sony and LiveOne
-### COP US
-- [+0] How Many Shares of Murphy Oil, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?
-- [+1] ConocoPhillips (COP) Gains As Market Dips: What You Should Know
-- [+0] How Many Shares of EOG Resources or ConocoPhillips Pay $1,000 a Month in Dividends?
-- [+0] Too Late To Buy ConocoPhillips After A 55% Year?
-- [+0] Oil Prices Remain High: Will ExxonMobil's Upstream Business Gain?
-- [+1] How ConocoPhillips' Strong Cash Flow Fuels Upstream Growth Prospects
+- [+0] 3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each
+- [+0] New Year’s Day 2027: What’s open & what’s closed?
+- [-1] Costco (COST) Stock May Look Fully Priced Following Tariff Refund Price Cuts
+- [+0] Is Walmart Stock Really That Expensive?
+- [+0] Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000
+- [+0] $1 Million In Costco Once Fell To About $466,000
+### 8801 JP
+- [+1] Mitsui Fudosan (TSE:8801) Stock May Be Undervalued On Fresh Share Buyback News
+- [+1] Ascott expands tie-up with Mitsui Fudosan for new Tokyo project
+- [+0] Is Mitsui Fudosan (TSE:8801) Undervalued Or Is Its Recent Bounce Already Priced In?
+### AMZN US
+- [+0] 3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each
+- [+0] Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025
+- [+1] The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?
+- [+0] Netflix Stock Fell A Third, Its Business Did Not
+- [+0] Is Walmart Stock Really That Expensive?
+- [+1] Don’t wait: Buy these stocks before a 10–15% rally
+### 300 HK
+- [+1] AB Electrolux (OM:ELUX B) Expands North America Partnership, Is It Still 22% Below Fair Value?
+### 1802 JP
+- [+0] Obayashi (TSE:1802) Stock Looks Fully Priced Despite Its 379% Run
+- [+0] Is Obayashi (TSE:1802) Reasonable, Or Is Too Much Priced In?
+- [+0] Brookfield agrees to divest builder Multiplex to Obayashi for $650m
+- [+0] Brookfield Business Selling Multiplex to Japan's Obayashi For $650 Million
+- [+0] Japanese construction firm Obayashi to acquire BCI UK Holdings
+- [+0] Soft China Economic Reports Roil Asian Stock Markets
+### 8795 JP
+- [+0] T&D Holdings (TSE:8795) Stock Could Still Be Reasonable On A 321% Run
+- [+1] T&D Holdings Inc (TDHOF) (Q2 2027) Earnings Call Highlights: Profit Hits 53% of Full-Year ...
+- [+0] T&D Holdings (TSE:8795) Stock Looks Reasonable On Its 287% Run
+- [+0] T&D Holdings (TSE:8795) Could Be 9% Undervalued After Its Recent Pullback
+- [+1] T&D Holdings Inc's Dividend Analysis
+- [+1] T&D Holdings Inc (TDHOF) (Q1 2027) Earnings Call Highlights: Strong Profit Growth and ...
+### 9697 JP
+- [+0] Are Consumer Discretionary Stocks Lagging  Cintas (CTAS) This Year?
+- [+0] Are Consumer Discretionary Stocks Lagging  Academy Sports and Outdoors (ASO) This Year?
+- [+1] Disney Q4 Earnings Beat Estimates, Revenues Rise Y/Y
+- [+0] Capcom (TSE:9697) Stock Looks Fully Valued As Its 220% Run Continues
+- [+0] Is Academy Sports and Outdoors (ASO) Stock Outpacing Its Consumer Discretionary Peers This Year?
+- [+1] Capcom (TSE:9697) After Strong Results And A Higher Dividend Looks Fully Valued
+### 4568 JP
+- [+1] Can AstraZeneca Sustain Its Strong Oncology Growth in 2027?
+- [+0] Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appointment
+- [+0] Will Cancer Drug Delivery Partnership Change Daiichi Sankyo Stock Narrative
+- [+0] AstraZeneca holds guidance as cancer drugs outrun the Farxiga generics hit
+- [+1] Daiichi Sankyo’s first-half profit rises on cancer drug growth; shares up
+- [+0] Anthropic IPO Filing, Steady Crude Prices Energize Asian Stock Markets
+### 5105 JP
+- [+0] Toyo Tire (TSE:5105) Stock Trades At A Discount As Its 179% Run Continues
+- [+0] Is Toyo Tire (TSE:5105) Below Fair Value After A 188% Run?
+- [+1] 3 Asian Dividend Stocks To Consider For Your Portfolio
+### 857 HK
+- [+0] Venture Global (VG) Adds 2.0 MTPA In Long Term LNG Supply Deals
+- [+0] Japan's Marubeni signs 20-year US LNG deal as Hormuz risks spur diversification
+- [+0] Thailand's PTT locks in 20 years of US LNG as Asian buyers keep Qatar on short contracts
+- [+0] Venture Global’s ‘Three Deals In Eight Days’ Streak Has Retail Bulls Buzzing — ‘VG To The Moon’
+- [+0] China extends rubber anti-dumping duties on U.S., EU and South Korea
+- [+0] Venture Global (VG) After The PetroChina Deal And The Case For Undervaluation
