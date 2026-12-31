@@ -1,4 +1,4 @@
-# Contexto 2026-12-31 01:42 UTC
+# Contexto 2026-12-31 03:55 UTC
 
 ## Mercado
 | Mercado | Último | 1D | 1M |
@@ -7,58 +7,58 @@
 | Nasdaq | 24,729.82 | -0.83% | +1.0% |
 | VIX | 16.82 | +8.17% | -23.4% |
 | 10Y UST | 5.06 | -0.16% | +2.7% |
-| Dólar (DXY) | 106.98 | +0.16% | +2.5% |
-| Petróleo WTI | 77.74 | -1.51% | -5.7% |
-| Oro | 3,521.60 | -1.20% | -3.9% |
-| Cobre | 5.49 | +2.05% | +0.5% |
-| Bitcoin | 50,698.69 | +5.55% | +0.6% |
-| USD/JPY | 162.29 | -0.28% | +1.7% |
-| USD/KRW | 1,332.88 | +0.18% | +0.7% |
-| USD/INR | 93.57 | +0.08% | +0.6% |
-| Nikkei | 60,755.81 | +1.35% | +1.1% |
-| Kospi | 5,238.44 | +1.93% | +6.6% |
-| Hang Seng | 22,598.78 | +0.46% | -1.3% |
-| Nifty | 25,274.85 | -0.46% | -1.3% |
-| Taiwan | 38,751.91 | -0.06% | -5.8% |
-| Jakarta | 5,120.60 | -1.03% | -2.3% |
-| MSCI EM (EEM) | 56.73 | -0.07% | -1.0% |
+| Dólar (DXY) | 107.01 | +0.19% | +2.5% |
+| Petróleo WTI | 78.88 | -0.06% | -4.3% |
+| Oro | 3,580.30 | +0.45% | -2.3% |
+| Cobre | 6.10 | +13.44% | +11.7% |
+| Bitcoin | 51,155.05 | +6.50% | +1.5% |
+| USD/JPY | 162.36 | -0.23% | +1.7% |
+| USD/KRW | 1,329.83 | -0.05% | +0.4% |
+| USD/INR | 93.83 | +0.28% | +1.7% |
+| Nikkei | 61,060.46 | +0.50% | +1.2% |
+| Kospi | 5,177.80 | -1.16% | -0.8% |
+| Hang Seng | 22,658.29 | -0.29% | -0.6% |
+| Nifty | 25,122.35 | +0.17% | -3.0% |
+| Taiwan | 38,909.35 | -0.43% | -6.3% |
+| Jakarta | 5,151.49 | +0.60% | -3.5% |
+| MSCI EM (EEM) | 56.37 | -0.63% | -4.3% |
 
 ## Resultados y consenso
 | Ticker | Resultados | Días | EPS est. | Últimas reacciones (1d) | Obj. analistas |
 |---|---|---|---|---|---|
-| BHEL IN | 2027-01-19 | 19 | 2.17 | -1.8%, +1.3%, +6.4%, -5.7% | 436.79 (+3%) |
 | V US | 2027-01-26 | 26 | 3.63 | -0.9%, +1.7%, +8.1%, -1.6% | 462.66 (+4%) |
 | MSFT US | 2027-01-27 | 27 | 4.85 | -0.2%, +14.7%, -5.0%, -9.8% | 635.32 (+37%) |
 | TSLA US | 2027-01-27 | 27 | 0.50 | +0.2%, -15.6%, -3.3%, -3.3% | 407.37 (+5%) |
+| 9697 JP | 2027-01-27 | 27 | 20.71 | -11.7%, +20.2%, -11.1%, +7.1% | 4915.62 (+4%) |
 | AAPL US | 2027-01-28 | 28 | 2.92 | -3.7%, -8.7%, +3.7%, +1.2% | 350.33 (+3%) |
 | MA US | 2027-01-28 | 28 | 5.11 | +4.5%, +1.7%, -5.7%, +3.3% | 734.78 (+9%) |
-| 9503 JP | 2027-01-29 | 29 | 84.50 | -3.5%, +0.2%, -5.1%, -2.1% | 3318.33 (+17%) |
-| 4768 JP | 2027-02-02 | 33 | 45.02 | -11.0%, +4.9%, -3.6%, +2.6% | 4254.55 (-1%) |
+| 4568 JP | 2027-01-29 | 29 | 39.79 | +10.5%, -11.0%, +5.5%, -0.5% | 3995.71 (+30%) |
 | LLY US | 2027-02-03 | 34 | 11.26 | +10.0%, +6.8%, +13.2%, +1.7% | 1531.43 (+14%) |
-| 9021 JP | 2027-02-03 | 34 | 93.63 | +2.3%, +0.9%, -3.6%, +8.1% | 3356.36 (-1%) |
-| 6448 JP | 2027-02-05 | 36 | 75.40 | +7.5%, +11.8%, +11.6%, -4.8% | 4375.00 (-7%) |
-| 1925 JP | 2027-02-09 | 40 | 46.67 | +4.7%, +1.6%, -5.1%, -5.0% | 2588.75 (+7%) |
+| AMZN US | 2027-02-04 | 35 | 2.39 | -5.6%, +19.8%, +2.1%, -9.7% | 327.20 (+20%) |
+| 8058 JP | 2027-02-04 | 35 | 57.47 | +10.5%, -0.8%, +8.2%, +8.9% | 5389.16 (+2%) |
+| 1802 JP | 2027-02-09 | 40 | 45.84 | +8.2%, -4.6%, -9.1%, +9.2% | 3812.50 (+5%) |
+| ANET US | 2027-02-09 | 40 | 1.29 | +8.7%, +6.7%, -14.8%, +0.7% | 249.65 (+7%) |
 | 2914 JP | 2027-02-10 | 41 | -235.46 | -1.2%, +5.2%, +3.8%, +0.7% | 6862.00 (+11%) |
-| 8766 JP | 2027-02-10 | 41 | n/d | -0.7%, -1.7% | 613.27 (+3%) |
-| 8795 JP | 2027-02-12 | 43 | 90.55 | +0.7%, -2.3%, -0.0%, -5.5% | 5411.11 (+11%) |
+| 6465 JP | 2027-02-11 | 42 | 27.47 | -5.5%, +2.4%, -6.3%, -5.8% | 3287.78 (+22%) |
+| 7272 JP | 2027-02-12 | 43 | 16.02 | -4.3%, +35.5%, +9.2%, +11.5% | 1827.78 (+4%) |
 | DVN US | 2027-02-16 | 47 | 1.51 | -4.3%, -5.6%, -9.1%, -0.5% | 58.00 (+32%) |
 | WMT US | 2027-02-18 | 49 | 0.78 | +0.5%, -9.1%, -8.1%, -2.9% | 136.52 (+11%) |
 | MELI UW | 2027-02-25 | 56 | 10.12 | -7.9%, -3.1%, -11.3%, -5.2% | 2120.07 (+45%) |
 | MP US | 2027-02-25 | 56 | -0.06 | -1.4%, +6.7%, -7.2%, +0.4% | 62.94 (+50%) |
 | COST US | 2027-03-04 | 63 | 4.85 | -3.0%, +2.0%, -4.7%, -0.9% | 1119.47 (+6%) |
-| TBBB US | 2027-03-10 | 69 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.13 (+12%) |
-| 1919 HK | 2027-03-18 | 77 | n/d | n/d | 17.25 (-11%) |
-| 300 HK | 2027-04-01 | 91 | 0.79 | +2.8%, +2.8% | 119.74 (+14%) |
-| 030190 KS | n/d | - | n/d | n/d | 25000.00 (+38%) |
+| TBBB US | 2027-03-10 | 69 | -0.97 | +11.3%, +18.7%, +0.6%, -5.7% | 71.21 (+13%) |
+| 2618 TT | 2027-03-11 | 70 | 0.93 | +8.4%, -5.3%, -2.6%, -1.0% | 51.49 (+7%) |
+| 1919 HK | 2027-03-18 | 77 | n/d | n/d | 17.27 (-11%) |
+| 181710 KS | n/d | - | n/d | -3.0%, +3.7%, -1.6%, -1.4% | 91750.00 (+9%) |
 
 ## Titulares recientes
 ### DVN US
+- [+0] Devon Energy (DVN) Could Be 24% Below Fair Value After Its Legal Setback
 - [+0] Occidental Cut $10.4B in Debt. What Comes Next?
 - [+0] Devon Energy Corporation (DVN) Is a Trending Stock: Facts to Know Before Betting on It
 - [+0] How Many Shares of Murphy Oil, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends?
 - [+0] Sector Update: Energy Stocks Rise Tuesday Afternoon
 - [+0] Sector Update: Energy Stocks Gain Pre-Bell Tuesday
-- [+1] Devon Energy vs. Dominion: Which Dividend Stock Pays You More in 10 Years?
 ### AAPL US
 - [-1] Does the AI risk feel 'more existential' for the first time?
 - [-1] Apple's memory costs are surging — why that's a warning for Micron and Samsung
@@ -75,11 +75,11 @@
 - [+0] What BBB Foods (TBBB) Said on Its Q3 Earnings Call
 ### MSFT US
 - [+0] Microsoft's AI chief makes 15 bold predictions for 2027
+- [+1] Why AI hardware wins or loses before customers ever use it
 - [+0] What Is Microsoft (MSFT) Signaling With Mustafa Suleyman’s 15 AI Predictions?
 - [+0] Aggressive: Hold AI Labs Liable “for the Rules They Are Already Breaking,” Demands Bill Gurley. Anthropic Is First Up
 - [+0] Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund
 - [+0] Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?
-- [+0] Google Could Match Nvidia's AI Chip Production in 2027
 ### MELI UW
 - [+0] Here's Why MercadoLibre (MELI) Fell More Than Broader Market
 - [+0] MercadoLibre Is Down 36% From Its January High. What Will It Take to Get Back to $2,300?
@@ -109,12 +109,12 @@
 - [+0] Rockwell Automation (ROK) Positioned at the Intersection of U.S. Reshoring and AI Automation
 - [+1] Matador Resources (MTDR) Upgraded Full-Year Production and CapEx Guidance Following Record Quarter
 ### V US
+- [+0] Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?
 - [+0] Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.
 - [+0] General Electric (GE) Is Back In Focus, But What Is Driving The Attention?
 - [+1] Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says
 - [+0] Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?
 - [+1] 5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth
-- [+1] Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return
 ### MA US
 - [+0] What Is Putting Mastercard (MA) Back In The Spotlight?
 - [+0] Bank Stocks Fell Into a Bear Market. 4 Financial Stocks to Buy That Are Within 5% of Their Highs.
@@ -133,7 +133,7 @@
 - [-1] Tesla is headed for its biggest annual stock decline since 2022
 - [+0] Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow
 - [+0] Elon Musk just revealed what makes Tesla and SpaceX different from other companies
-- [+1] Tesla is on the cusp of record annual sales after 2 years of declines
+- [+0] 'I Cut Them Off': Elon Musk Says Tesla and SpaceX Lost Anthropic Access Over 'Tainted Data', but Got It Back Within Days
 - [-1] Elon Musk’s Nvidia post misses a big 2027 stock warning
 - [+0] Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case
 ### 1919 HK
@@ -150,45 +150,65 @@
 - [+0] Is Walmart Stock Really That Expensive?
 - [+0] Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000
 - [+0] $1 Million In Costco Once Fell To About $466,000
-### 4768 JP
-- [+1] CrowdStrike Expands JAPAC MSSP Partnerships To Broaden Falcon SMB Reach
-### 300 HK
-- [+1] AB Electrolux (OM:ELUX B) Expands North America Partnership, Is It Still 22% Below Fair Value?
-### 8795 JP
-- [+0] T&D Holdings (TSE:8795) Stock Could Still Be Reasonable On A 321% Run
-- [+1] T&D Holdings Inc (TDHOF) (Q2 2027) Earnings Call Highlights: Profit Hits 53% of Full-Year ...
-- [+0] T&D Holdings (TSE:8795) Stock Looks Reasonable On Its 287% Run
-- [+0] T&D Holdings (TSE:8795) Could Be 9% Undervalued After Its Recent Pullback
-- [+1] T&D Holdings Inc's Dividend Analysis
-- [+1] T&D Holdings Inc (TDHOF) (Q1 2027) Earnings Call Highlights: Strong Profit Growth and ...
-### 9503 JP
-- [+0] Japanese Utility Takes Stake in Virginia BESS Project Serving PJM
-- [+1] Kansai Electric Power Co Inc's Dividend Analysis
-- [+0] Is Kansai Electric Power Company (TSE:9503) Fully Valued On Its New 2046 Bond Issue?
-### 1925 JP
-- [+0] Can Daiwa House Industry (TSE:1925) Trade At A Discount On Earnings?
-- [+1] Daiwa House Industry Co Ltd's Dividend Analysis
-- [+0] Daiwa House Industry (TSE:1925) Could Be 26% Above Fair Value As Valuation Signals Clash
-### 6448 JP
-- [+0] 3 Undervalued Stocks Trading Up To 36% Below Cash Flow Value
-- [+0] Brother Industries (TSE:6448) Stock Could Be 34% Undervalued On Cash Flow
-### 9021 JP
-- [+0] The Zacks Analyst Blog Highlights West Japan Railway, Union Pacific and Canadian National Railway
-- [+1] 3 Dividend-Paying Stocks From the Railroad Industry You Can Count on
-- [+0] Best Value Stocks to Buy for December 16th
-- [+0] West Japan Railway (TSE:9021) Stock Looks Like A Bargain On Earnings
-- [+1] West Japan Railway (WJRYY) Upgraded to Strong Buy: Here's Why
-- [+0] EMCOR and D.R. Horton have been highlighted as Zacks Bull and Bear of the Day
-### 8766 JP
-- [+0] Japan Has a Lot of Value, This Fund Manager Says. Where He’s Investing.
-- [+0] ACGL vs. TKOMY: Which Stock Is the Better Value Option?
-- [+0] eVTOL Partnership Might Change The Case For Investing In Tobu Railway Stock (TSE:9001)
-- [+0] Tokio Marine Holdings (TSE:8766) Stock Looks Undervalued Relative To Capital Returns
-- [+0] High AI Anxiety Blunts Asian Stock Markets
-- [+0] CB or TKOMY: Which Is the Better Value Stock Right Now?
-### BHEL IN
-- [+1] Azad Engineering Ltd (NSE:AZAD) (Q2 2027) Earnings Call Highlights: Record Revenue of Rs 187. ...
-- [+0] thyssenkrupp nucera AG & Co (THYKF) (Q3 2026) Earnings Call Highlights: Strategic Pivot to ...
-- [+1] GE Power India Ltd (BOM:532309) Q3 2026 Earnings Call Highlights: Strong Profit Growth Amid ...
-- [+0] Synergy Green Industries Ltd (BOM:541929) Q3 2026 Earnings Call Highlights: Expansion Plans and ...
-- [+0] Adani secures Japanese funding for India’s green energy corridor
+### 181710 KS
+- [+1] NHN (XKRX:181710) (Q3 2026) Earnings Call Highlights: Operating Profit Doubles as Payments and ...
+- [+1] NHN (XKRX:181710) (Q2 2026) Earnings Call Highlights: Record Revenue and Operating Profit ...
+### AMZN US
+- [+0] Citadel's Griffin maps AI to a bubble that turned $10,000 into millions
+- [+1] Why AI hardware wins or loses before customers ever use it
+- [+0] 3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each
+- [+0] Amazon’s Instinct Deal Will Likely Have a Small Sales Impact, But It Offers Big Strategic Leverage
+- [+0] Goldman Sees Amazon’s AI Business at About $137 Billion in 2028, More Than All of AWS in 2025
+- [+1] The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?
+### 1802 JP
+- [+0] Obayashi (TSE:1802) Stock Looks Fully Priced Despite Its 379% Run
+- [+0] Is Obayashi (TSE:1802) Reasonable, Or Is Too Much Priced In?
+- [+0] Brookfield agrees to divest builder Multiplex to Obayashi for $650m
+- [+0] Brookfield Business Selling Multiplex to Japan's Obayashi For $650 Million
+- [+0] Japanese construction firm Obayashi to acquire BCI UK Holdings
+- [+0] Soft China Economic Reports Roil Asian Stock Markets
+### 7272 JP
+- [+0] Zacks Industry Outlook Highlights Yamaha, Li Auto, Nissan Motor and Polestar Automotive
+- [+1] 4 Foreign Auto Stocks for 2027 as Global Markets Face Uneven Growth
+- [+0] Yamaha Motor (TSE:7272) Stock Could Be 38% Overvalued As Cash Flow Stalls
+- [+1] Deere (DE) Expands Into Side By Sides As Federal Scrutiny Builds
+- [+0] Harley-Davidson Stock Jumps as Citi Bets on a Turnaround
+- [+0] Yamaha Motor (TSE:7272) Stock Looks Fully Priced As Its 116% Run Continues
+### 2618 TT
+- [+0] How Investors May Respond To Boeing (BA) Widebody Jet Orders
+- [+0] Boeing Stock Is Down 26% in 2026 Despite Another Dreamliner Win
+- [+0] Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall
+- [+0] Boeing’s Dreamliner Gets $6.76 Billion Vote of Confidence From Taiwan’s EVA Air
+- [+0] Two points-booking mistakes I made with EVA Air and World of Hyatt — and the lesson
+- [+0] There will soon be a new 16-hour flight to Asia from the US
+### 9697 JP
+- [+0] Are Consumer Discretionary Stocks Lagging  Cintas (CTAS) This Year?
+- [+0] Are Consumer Discretionary Stocks Lagging  Academy Sports and Outdoors (ASO) This Year?
+- [+1] Disney Q4 Earnings Beat Estimates, Revenues Rise Y/Y
+- [+0] Capcom (TSE:9697) Stock Looks Fully Valued As Its 220% Run Continues
+- [+0] Is Academy Sports and Outdoors (ASO) Stock Outpacing Its Consumer Discretionary Peers This Year?
+- [+1] Capcom (TSE:9697) After Strong Results And A Higher Dividend Looks Fully Valued
+### 6465 JP
+- [+0] Hoshizaki (TSE:6465) Stock May Be 38% Undervalued On Cash Flow
+- [+1] Hoshizaki (TSE:6465) The Latest Update Raises A Bigger Question
+### 4568 JP
+- [+1] Can AstraZeneca Sustain Its Strong Oncology Growth in 2027?
+- [+0] Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appointment
+- [+0] Will Cancer Drug Delivery Partnership Change Daiichi Sankyo Stock Narrative
+- [+0] AstraZeneca holds guidance as cancer drugs outrun the Farxiga generics hit
+- [+1] Daiichi Sankyo’s first-half profit rises on cancer drug growth; shares up
+- [+0] Anthropic IPO Filing, Steady Crude Prices Energize Asian Stock Markets
+### 8058 JP
+- [+0] Hudbay's Q3: Copper World Gets the Green Light
+- [+0] JPMorgan opens Kinexys blockchain platform to banks in Japan
+- [+0] Mitsubishi launches all-new Pajero in Australia, NZ
+- [+0] Isuzu to double its investment in Thailand by 2030
+- [+0] Mitsubishi invests in Masan Group’s food-and-drinks business
+- [+0] Mitsubishi invests in Masan Group’s food-and-drinks business
+### ANET US
+- [+0] The Highest-Rated Data Center Stock for 2027 Might Surprise You
+- [+1] Arista Stock Prices In Growth Management Expects To Slow
+- [+0] Your Arista Gain Now Depends On Beating Forecasts
+- [+0] Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks
+- [+0] What Would Make Super Micro Stock A Buy?
+- [+1] Which corners of tech sector look best positioned to outperform in 2027?
